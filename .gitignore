@@ -104,3 +104,13 @@ Desktop.ini
 *.log
 *.tmp
 *.temp
+# M3 local research artifacts
+mlruns.zip
+reports/milestones/M3_5_GNN_reference_oof_predictions.csv
+reports/milestones/M3_5a_RF_vs_GINE_matched_oof_molecules.csv
+reports/milestones/M3_6_GATv2_reference_oof_predictions.csv
+reports/milestones/M3_6d_three_model_and_ensemble_fit_only_OOF.csv
+reports/milestones/M3_7a_fit_only_scaffold_structures.csv
+reports/milestones/M3_7b_calibration_predictions.csv
+reports/milestones/M3_7c_dev_validation_predictions.csv
+reports/milestones/M3_7d_locked_test_predictions.csv
