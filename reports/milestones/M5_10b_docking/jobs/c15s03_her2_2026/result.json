@@ -1,0 +1,55 @@
+{
+  "job": {
+    "job_id": "c15s03_her2_2026",
+    "candidate_id": "VAEFT1-ac15f20ca57648b0ffc77a82",
+    "state_id": "VAEFT1-ac15f20ca57648b0ffc77a82__b68b035cae1f945b",
+    "library": "dual20",
+    "shortlist_index": 15,
+    "state_smiles": "C=CC(=O)Nc1cc2c(Nc3ccc(Br)c(F)c3)ncnc2cc1OCCC[NH+]1CC[NH+](C)CC1",
+    "formal_charge": 2,
+    "baseline": false,
+    "target": "her2",
+    "receptor": "her2",
+    "seed": 2026,
+    "receptor_path": "data\\structures\\m5_9b4e\\her2_receptor.pdbqt",
+    "box": {
+      "center_x": 13.0477,
+      "center_y": 1.8101,
+      "center_z": 28.1689,
+      "size_x": 24.0,
+      "size_y": 24.163,
+      "size_z": 24.0
+    },
+    "ligand_path": "reports\\milestones\\M5_10a4_pdbqt\\states\\VAEFT1-ac15f20ca57648b0ffc77a82__b68b035cae1f945b.pdbqt"
+  },
+  "protocol_sha256": "c1fc1d1c47d8ac9985a28ebc42722483fc00d491588b7474617eca56e354ac64",
+  "pose_count": 20,
+  "top_score_kcal_mol": -8.9,
+  "scores_kcal_mol": [
+    -8.9,
+    -8.575,
+    -8.495,
+    -8.458,
+    -8.237,
+    -8.227,
+    -8.202,
+    -8.07,
+    -8.043,
+    -8.041,
+    -7.952,
+    -7.898,
+    -7.846,
+    -7.828,
+    -7.82,
+    -7.677,
+    -7.645,
+    -7.628,
+    -7.612,
+    -7.427
+  ],
+  "artifacts_sha256": {
+    "poses.pdbqt": "1854b337ab5647070ddc593c61dac27563c3066a242bc14b655e4b6ea94fabc8",
+    "vina.log": "8547129a9f7cb0dee9d82fb3ce879d6bcab61a6c9e5a9537da9444cc9065a710",
+    "top1.sdf": "6f8e1159d2e6e1a66b13a6e0ceba95f7f0cda7aa2b55fe24cfe0513d1b82ce5b"
+  }
+}

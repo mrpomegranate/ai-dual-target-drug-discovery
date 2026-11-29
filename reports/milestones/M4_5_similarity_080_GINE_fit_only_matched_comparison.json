@@ -1,0 +1,410 @@
+{
+  "rf": {
+    "pooled": {
+      "egfr": {
+        "n": 4343,
+        "mae": 0.803690902417428,
+        "spearman": 0.695191951434557,
+        "group_macro_mae": 0.7943904048422842
+      },
+      "her2": {
+        "n": 1524,
+        "mae": 0.6037267518914896,
+        "spearman": 0.7092011331086474,
+        "group_macro_mae": 0.6522242545563098
+      },
+      "dual": {
+        "n": 657,
+        "positives": 400,
+        "prevalence": 0.60882800608828,
+        "average_precision": 0.8799605329531607
+      }
+    },
+    "by_fold": {
+      "0": {
+        "egfr": {
+          "n": 975,
+          "mae": 0.8746266246399551,
+          "spearman": 0.608102870777071,
+          "group_macro_mae": 0.8289728934198035
+        },
+        "her2": {
+          "n": 163,
+          "mae": 0.7029931761685976,
+          "spearman": 0.5109191514279657,
+          "group_macro_mae": 0.4775763392198257
+        },
+        "dual": {
+          "n": 96,
+          "positives": 67,
+          "prevalence": 0.6979166666666666,
+          "average_precision": 0.8330415111610161
+        }
+      },
+      "1": {
+        "egfr": {
+          "n": 842,
+          "mae": 0.8457249598465857,
+          "spearman": 0.6610030121315651,
+          "group_macro_mae": 0.8317322480834202
+        },
+        "her2": {
+          "n": 323,
+          "mae": 0.5975790629731919,
+          "spearman": 0.6635130992481801,
+          "group_macro_mae": 0.7247002669629915
+        },
+        "dual": {
+          "n": 123,
+          "positives": 74,
+          "prevalence": 0.6016260162601627,
+          "average_precision": 0.718095036032632
+        }
+      },
+      "2": {
+        "egfr": {
+          "n": 908,
+          "mae": 0.7768118103753253,
+          "spearman": 0.7410842135639625,
+          "group_macro_mae": 0.7534978744847798
+        },
+        "her2": {
+          "n": 272,
+          "mae": 0.5734364735488368,
+          "spearman": 0.7584638072415351,
+          "group_macro_mae": 0.6071425386943563
+        },
+        "dual": {
+          "n": 138,
+          "positives": 85,
+          "prevalence": 0.6159420289855072,
+          "average_precision": 0.840066405100966
+        }
+      },
+      "3": {
+        "egfr": {
+          "n": 829,
+          "mae": 0.7875694710961108,
+          "spearman": 0.6831040595200197,
+          "group_macro_mae": 0.7962384544093777
+        },
+        "her2": {
+          "n": 310,
+          "mae": 0.6997077118557851,
+          "spearman": 0.6507275620406299,
+          "group_macro_mae": 0.7774735993410348
+        },
+        "dual": {
+          "n": 97,
+          "positives": 57,
+          "prevalence": 0.5876288659793815,
+          "average_precision": 0.8913531030917454
+        }
+      },
+      "4": {
+        "egfr": {
+          "n": 789,
+          "mae": 0.7190468930603774,
+          "spearman": 0.7472795945299853,
+          "group_macro_mae": 0.763439187709437
+        },
+        "her2": {
+          "n": 456,
+          "mae": 0.5254156433031375,
+          "spearman": 0.7720381550778399,
+          "group_macro_mae": 0.6126537233847825
+        },
+        "dual": {
+          "n": 203,
+          "positives": 117,
+          "prevalence": 0.5763546798029556,
+          "average_precision": 0.9711187263039723
+        }
+      }
+    },
+    "diagnostics": {
+      "largest_holdout_group": {
+        "holdout_fold": 0,
+        "similarity_group_id": "SIM-1dce38d044104337f0bd",
+        "molecules": 727,
+        "egfr_n": 705,
+        "egfr_mae": 0.8772643157274721,
+        "her2_n": 95,
+        "her2_mae": 0.8848773217347071
+      },
+      "fold0_largest_group_share": 0.6976967370441459
+    }
+  },
+  "gine": {
+    "pooled": {
+      "egfr": {
+        "n": 4343,
+        "mae": 0.9645965311511986,
+        "spearman": 0.48322391102986373,
+        "group_macro_mae": 0.9771337139148415
+      },
+      "her2": {
+        "n": 1524,
+        "mae": 0.6834411155465848,
+        "spearman": 0.6276843543465902,
+        "group_macro_mae": 0.7545798331016453
+      },
+      "dual": {
+        "n": 657,
+        "positives": 400,
+        "prevalence": 0.60882800608828,
+        "average_precision": 0.8516042996293869
+      }
+    },
+    "by_fold": {
+      "0": {
+        "egfr": {
+          "n": 975,
+          "mae": 0.9918024264006086,
+          "spearman": 0.4215587343717836,
+          "group_macro_mae": 0.9972702000470993
+        },
+        "her2": {
+          "n": 163,
+          "mae": 0.809356116724558,
+          "spearman": 0.47498789410005654,
+          "group_macro_mae": 0.5390553980489089
+        },
+        "dual": {
+          "n": 96,
+          "positives": 67,
+          "prevalence": 0.6979166666666666,
+          "average_precision": 0.8127549245202907
+        }
+      },
+      "1": {
+        "egfr": {
+          "n": 842,
+          "mae": 0.9662977128735258,
+          "spearman": 0.47409461081212323,
+          "group_macro_mae": 0.9953661380781468
+        },
+        "her2": {
+          "n": 323,
+          "mae": 0.655896938935577,
+          "spearman": 0.6169017826931259,
+          "group_macro_mae": 0.7658249039605476
+        },
+        "dual": {
+          "n": 123,
+          "positives": 74,
+          "prevalence": 0.6016260162601627,
+          "average_precision": 0.680039902368367
+        }
+      },
+      "2": {
+        "egfr": {
+          "n": 908,
+          "mae": 1.0246704178009902,
+          "spearman": 0.3833364376041171,
+          "group_macro_mae": 0.9820419524507926
+        },
+        "her2": {
+          "n": 272,
+          "mae": 0.678392914349035,
+          "spearman": 0.6648414112441337,
+          "group_macro_mae": 0.7611021036611336
+        },
+        "dual": {
+          "n": 138,
+          "positives": 85,
+          "prevalence": 0.6159420289855072,
+          "average_precision": 0.8698203393447494
+        }
+      },
+      "3": {
+        "egfr": {
+          "n": 829,
+          "mae": 0.9445287501517311,
+          "spearman": 0.5171141646245313,
+          "group_macro_mae": 1.005140554433394
+        },
+        "her2": {
+          "n": 310,
+          "mae": 0.7531898057968399,
+          "spearman": 0.5232053415940973,
+          "group_macro_mae": 0.8470701091868199
+        },
+        "dual": {
+          "n": 97,
+          "positives": 57,
+          "prevalence": 0.5876288659793815,
+          "average_precision": 0.8441681255816946
+        }
+      },
+      "4": {
+        "egfr": {
+          "n": 789,
+          "mae": 0.8811123213820895,
+          "spearman": 0.6383269490069882,
+          "group_macro_mae": 0.904141769966219
+        },
+        "her2": {
+          "n": 456,
+          "mae": 0.6135368186200504,
+          "spearman": 0.6479873023496364,
+          "group_macro_mae": 0.7626989905133748
+        },
+        "dual": {
+          "n": 203,
+          "positives": 117,
+          "prevalence": 0.5763546798029556,
+          "average_precision": 0.9607705883783162
+        }
+      }
+    },
+    "diagnostics": {
+      "largest_holdout_group": {
+        "holdout_fold": 0,
+        "similarity_group_id": "SIM-1dce38d044104337f0bd",
+        "molecules": 727,
+        "egfr_n": 705,
+        "egfr_mae": 0.985722055675617,
+        "her2_n": 95,
+        "her2_mae": 1.0422178721109479
+      },
+      "fold0_largest_group_share": 0.6976967370441459
+    }
+  },
+  "rf75_gine25": {
+    "pooled": {
+      "egfr": {
+        "n": 4343,
+        "mae": 0.8180032846940164,
+        "spearman": 0.681196126057501,
+        "group_macro_mae": 0.8172570371806936
+      },
+      "her2": {
+        "n": 1524,
+        "mae": 0.5948499159100751,
+        "spearman": 0.7183226463646941,
+        "group_macro_mae": 0.6536279527390166
+      },
+      "dual": {
+        "n": 657,
+        "positives": 400,
+        "prevalence": 0.60882800608828,
+        "average_precision": 0.884869815671465
+      }
+    },
+    "by_fold": {
+      "0": {
+        "egfr": {
+          "n": 975,
+          "mae": 0.8774965836406381,
+          "spearman": 0.6048001815687385,
+          "group_macro_mae": 0.844424450040708
+        },
+        "her2": {
+          "n": 163,
+          "mae": 0.6916915852070866,
+          "spearman": 0.5443424613254426,
+          "group_macro_mae": 0.4799691056036966
+        },
+        "dual": {
+          "n": 96,
+          "positives": 67,
+          "prevalence": 0.6979166666666666,
+          "average_precision": 0.8353049161743773
+        }
+      },
+      "1": {
+        "egfr": {
+          "n": 842,
+          "mae": 0.8512139605872486,
+          "spearman": 0.6353838919610246,
+          "group_macro_mae": 0.8519232440184807
+        },
+        "her2": {
+          "n": 323,
+          "mae": 0.5915441727900659,
+          "spearman": 0.6943727080697324,
+          "group_macro_mae": 0.7135742099861578
+        },
+        "dual": {
+          "n": 123,
+          "positives": 74,
+          "prevalence": 0.6016260162601627,
+          "average_precision": 0.6908356570128996
+        }
+      },
+      "2": {
+        "egfr": {
+          "n": 908,
+          "mae": 0.8227309354566491,
+          "spearman": 0.7199324514191952,
+          "group_macro_mae": 0.7915594052026127
+        },
+        "her2": {
+          "n": 272,
+          "mae": 0.5679550174158967,
+          "spearman": 0.7755951347591005,
+          "group_macro_mae": 0.620972052137086
+        },
+        "dual": {
+          "n": 138,
+          "positives": 85,
+          "prevalence": 0.6159420289855072,
+          "average_precision": 0.8650975407312705
+        }
+      },
+      "3": {
+        "egfr": {
+          "n": 829,
+          "mae": 0.7937609919734504,
+          "spearman": 0.6733620372923923,
+          "group_macro_mae": 0.8217713335713489
+        },
+        "her2": {
+          "n": 310,
+          "mae": 0.6855937184836145,
+          "spearman": 0.6398706286755437,
+          "group_macro_mae": 0.7617522952593637
+        },
+        "dual": {
+          "n": 97,
+          "positives": 57,
+          "prevalence": 0.5876288659793815,
+          "average_precision": 0.8784442734993325
+        }
+      },
+      "4": {
+        "egfr": {
+          "n": 789,
+          "mae": 0.7290740048433462,
+          "spearman": 0.7474986667827994,
+          "group_macro_mae": 0.7772031503611115
+        },
+        "her2": {
+          "n": 456,
+          "mae": 0.5169275398683414,
+          "spearman": 0.7595137145915173,
+          "group_macro_mae": 0.62675349275665
+        },
+        "dual": {
+          "n": 203,
+          "positives": 117,
+          "prevalence": 0.5763546798029556,
+          "average_precision": 0.9735515626123696
+        }
+      }
+    },
+    "diagnostics": {
+      "largest_holdout_group": {
+        "holdout_fold": 0,
+        "similarity_group_id": "SIM-1dce38d044104337f0bd",
+        "molecules": 727,
+        "egfr_n": 705,
+        "egfr_mae": 0.8784722406323321,
+        "her2_n": 95,
+        "her2_mae": 0.8699240654087085
+      },
+      "fold0_largest_group_share": 0.6976967370441459
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "counts": {
+    "library_records": 4000,
+    "unique_smiles_across_libraries": 3922
+  },
+  "dual20_vs_dual300_seed_similarity_standardization": {
+    "comparison": "dual300",
+    "comparison_passes_at_reference_similarity_mix": 579.6205195625736,
+    "interpretation": "Descriptive standardization only; not causal or independent model validation",
+    "observed_comparison_passes": 741,
+    "observed_reference_passes": 579,
+    "reference": "dual20",
+    "reference_total": 1000,
+    "strata": [
+      {
+        "band": "seed_similarity_lt_0_4",
+        "comparison_n": 263,
+        "comparison_pass_rate": 0.22053231939163498,
+        "reference_n": 485,
+        "reference_pass_rate": 0.20412371134020618
+      },
+      {
+        "band": "seed_similarity_0_4_to_lt_0_6",
+        "comparison_n": 400,
+        "comparison_pass_rate": 0.895,
+        "reference_n": 344,
+        "reference_pass_rate": 0.9040697674418605
+      },
+      {
+        "band": "seed_similarity_0_6_to_lt_0_8",
+        "comparison_n": 299,
+        "comparison_pass_rate": 0.9632107023411371,
+        "reference_n": 164,
+        "reference_pass_rate": 0.9878048780487805
+      },
+      {
+        "band": "seed_similarity_ge_0_8",
+        "comparison_n": 38,
+        "comparison_pass_rate": 0.9736842105263158,
+        "reference_n": 7,
+        "reference_pass_rate": 1.0
+      }
+    ]
+  },
+  "exact_overlap": [
+    {
+      "identical_smiles_overlap": 0,
+      "library_a": "brics",
+      "library_b": "vae300"
+    },
+    {
+      "identical_smiles_overlap": 0,
+      "library_a": "brics",
+      "library_b": "dual20"
+    },
+    {
+      "identical_smiles_overlap": 0,
+      "library_a": "brics",
+      "library_b": "dual300"
+    },
+    {
+      "identical_smiles_overlap": 28,
+      "library_a": "vae300",
+      "library_b": "dual20"
+    },
+    {
+      "identical_smiles_overlap": 23,
+      "library_a": "vae300",
+      "library_b": "dual300"
+    },
+    {
+      "identical_smiles_overlap": 39,
+      "library_a": "dual20",
+      "library_b": "dual300"
+    }
+  ],
+  "experimental_labels_read": false,
+  "limitations": [
+    "All generator activity metrics are predictions from the same frozen model, not assays",
+    "Low FIT similarity increases risk of extrapolation; high similarity may reflect near memorization",
+    "Generator training populations differ: BRICS dual-active seeds vs VAE all FIT vs fine-tuned FIT dual-active",
+    "Generator-band standardization is descriptive only, not causal; bands include few dual20 near-neighbors",
+    "PAT had no top-K precision advantage in M4 exploratory validation",
+    "M4 EGFR nominal 90% intervals covered only 84.6% on exploratory validation",
+    "Heuristic SMARTS alerts and simple molecular filters are not toxicity or synthesizeability tests"
+  ],
+  "output_hashes": {
+    "overlap": "5f04cb43a17adfec0fddba43ec0d9d4fd19d957719f044ee828d772163f7e0ac",
+    "shortlist": "ca09df357c680081b4ca47a48712a671714914c69f447f7f1fca36f82eac7d7e",
+    "summary": "6bdb2f1e4d4335a2a87609391a91b6fb3766acbcf1a27de8196d2d2b65c757a2"
+  },
+  "outputs": {
+    "json": "reports\\milestones\\M5_6_similarity_080_four_generator_comparison.json",
+    "overlap": "reports\\milestones\\M5_6_similarity_080_four_generator_comparison_exact_overlap.csv",
+    "shortlist": "reports\\milestones\\M5_6_similarity_080_four_generator_comparison_provisional_diverse_shortlist.csv",
+    "summary": "reports\\milestones\\M5_6_similarity_080_four_generator_comparison_generator_summary.csv"
+  },
+  "research_only": true,
+  "retraining_or_recalibration_performed": false,
+  "shortlist_audit": {
+    "brics": {
+      "eligible_before_diversity": 46,
+      "selected": 5,
+      "target": 5
+    },
+    "dual20": {
+      "eligible_before_diversity": 456,
+      "selected": 5,
+      "target": 5
+    },
+    "dual300": {
+      "eligible_before_diversity": 585,
+      "selected": 5,
+      "target": 5
+    },
+    "vae300": {
+      "eligible_before_diversity": 399,
+      "selected": 5,
+      "target": 5
+    }
+  },
+  "shortlist_count": 20,
+  "shortlist_is_provisional": true,
+  "shortlist_policy": {
+    "exclude_chemical_review_flags": true,
+    "exclude_max_fit_similarity_gte_0_8": true,
+    "exclude_unresolved_stereochemistry": true,
+    "generator_order": [
+      "brics",
+      "vae300",
+      "dual20",
+      "dual300"
+    ],
+    "max_pairwise_tanimoto": 0.65,
+    "no_threshold_tuning_on_generated_scores": true,
+    "per_generator_quota": 5,
+    "require_frozen_PAT_cutoff": true,
+    "require_unique_nonempty_Murcko_scaffold": true
+  },
+  "source_provenance": {
+    "brics": {
+      "report_sha256": "a8ceb9cb9c7cb1e5381150c49bcbf865328da6a2fdbd34bbe3137e3810ab14fb",
+      "scored_csv_sha256": "767446512be4abbdfea35112f9d82a27b7e3f66212e074d00be08aa1c8dd5a2c"
+    },
+    "dual20": {
+      "report_sha256": "0e44f6f60e13ed5f0035cdecb48c062c0907aa96dc119d60a527b19b909fe966",
+      "scored_csv_sha256": "4284f2fb9e9cb8f21e9de03b9a774273eaf50ebb0480c5011db75f6d46adfa30"
+    },
+    "dual300": {
+      "report_sha256": "3f52631d258ddfdb6ed1c2e5bc38e6bc40176f54021226cd02dc089821e698a3",
+      "scored_csv_sha256": "de7c595137a20a21229d4715438379b56cf06a802e0157688de378039b04928a"
+    },
+    "m4_screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+    "vae300": {
+      "report_sha256": "e49911d7a56613d43042554deaa2698f65c4facfa874763faf60d7dfc6c12c31",
+      "scored_csv_sha256": "cde9646b6752fad188ae5366af3c5de16a22fbcecc09eb70529b071ea396f884"
+    }
+  },
+  "status": "M5_6_GENERATOR_COMPARISON_AND_PROVISIONAL_SHORTLIST_COMPLETE",
+  "summary": [
+    {
+      "both_pic50_above_6": 329,
+      "chemical_review": 41,
+      "fit_similarity_high": 0,
+      "fit_similarity_low": 1000,
+      "fit_similarity_moderate": 0,
+      "library": "brics",
+      "median_egfr_pic50": 6.134021276456384,
+      "median_her2_pic50": 5.9112536973107,
+      "median_max_similarity_to_fit": 0.252336,
+      "median_pat_utility": -1.8483552617435426,
+      "median_predicted_egfr_ic50_nM": 734.4830325599048,
+      "median_predicted_her2_ic50_nM": 1226.7236501391908,
+      "n": 1000,
+      "pat_flagged": 53,
+      "stereochemistry_review": 102
+    },
+    {
+      "both_pic50_above_6": 661,
+      "chemical_review": 95,
+      "fit_similarity_high": 49,
+      "fit_similarity_low": 647,
+      "fit_similarity_moderate": 304,
+      "library": "vae300",
+      "median_egfr_pic50": 6.540454568031104,
+      "median_her2_pic50": 6.341066880780568,
+      "median_max_similarity_to_fit": 0.471429,
+      "median_pat_utility": -1.2740833694704574,
+      "median_predicted_egfr_ic50_nM": 288.10167053706255,
+      "median_predicted_her2_ic50_nM": 455.96674196899386,
+      "n": 1000,
+      "pat_flagged": 521,
+      "stereochemistry_review": 120
+    },
+    {
+      "both_pic50_above_6": 704,
+      "chemical_review": 73,
+      "fit_similarity_high": 46,
+      "fit_similarity_low": 635,
+      "fit_similarity_moderate": 319,
+      "library": "dual20",
+      "median_egfr_pic50": 6.680701322648995,
+      "median_her2_pic50": 6.43691795381214,
+      "median_max_similarity_to_fit": 0.507144,
+      "median_pat_utility": -1.1030625865618462,
+      "median_predicted_egfr_ic50_nM": 208.59288049918277,
+      "median_predicted_her2_ic50_nM": 365.6638793213518,
+      "n": 1000,
+      "pat_flagged": 579,
+      "stereochemistry_review": 121
+    },
+    {
+      "both_pic50_above_6": 840,
+      "chemical_review": 61,
+      "fit_similarity_high": 83,
+      "fit_similarity_low": 508,
+      "fit_similarity_moderate": 409,
+      "library": "dual300",
+      "median_egfr_pic50": 7.090326202821248,
+      "median_her2_pic50": 6.718004112950106,
+      "median_max_similarity_to_fit": 0.593594,
+      "median_pat_utility": -0.7296879856209282,
+      "median_predicted_egfr_ic50_nM": 81.2221544056452,
+      "median_predicted_her2_ic50_nM": 191.42379785822177,
+      "n": 1000,
+      "pat_flagged": 741,
+      "stereochemistry_review": 93
+    }
+  ]
+}

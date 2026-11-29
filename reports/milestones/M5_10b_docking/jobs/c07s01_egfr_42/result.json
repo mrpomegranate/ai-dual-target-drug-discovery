@@ -1,0 +1,55 @@
+{
+  "job": {
+    "job_id": "c07s01_egfr_42",
+    "candidate_id": "VAE1-5cf2a76466f3461a67a56cb1",
+    "state_id": "VAE1-5cf2a76466f3461a67a56cb1__5cf2a76466f3461a",
+    "library": "vae300",
+    "shortlist_index": 7,
+    "state_smiles": "CNc1cc2ncnc(Nc3ccc(Oc4ccccn4)c(Cl)c3)c2cc1NC(=O)/C=C/CN(C)C",
+    "formal_charge": 0,
+    "baseline": true,
+    "target": "egfr",
+    "receptor": "egfr_a",
+    "seed": 42,
+    "receptor_path": "data\\structures\\m5_9b4e\\egfr_a_receptor.pdbqt",
+    "box": {
+      "center_x": 22.0137,
+      "center_y": 0.2528,
+      "center_z": 52.794,
+      "size_x": 27.709,
+      "size_y": 24.0,
+      "size_z": 24.0
+    },
+    "ligand_path": "reports\\milestones\\M5_10a4_pdbqt\\states\\VAE1-5cf2a76466f3461a67a56cb1__5cf2a76466f3461a.pdbqt"
+  },
+  "protocol_sha256": "c1fc1d1c47d8ac9985a28ebc42722483fc00d491588b7474617eca56e354ac64",
+  "pose_count": 20,
+  "top_score_kcal_mol": -8.849,
+  "scores_kcal_mol": [
+    -8.849,
+    -8.635,
+    -8.625,
+    -8.418,
+    -8.397,
+    -8.384,
+    -8.258,
+    -8.212,
+    -8.139,
+    -8.134,
+    -8.091,
+    -7.978,
+    -7.977,
+    -7.971,
+    -7.904,
+    -7.887,
+    -7.853,
+    -7.85,
+    -7.837,
+    -7.817
+  ],
+  "artifacts_sha256": {
+    "poses.pdbqt": "2f648a80749776851559c46be2879546234256395c9746201b167235ca601c19",
+    "vina.log": "e68b8369ba612ce3c0930c13eaac65b31e0f495695d1208391329623a894342b",
+    "top1.sdf": "fa32e92300d52639262ee5614b8587e520f66b5de2b3b46f8750dbc2cea3a865"
+  }
+}

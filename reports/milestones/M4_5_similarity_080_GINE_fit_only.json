@@ -1,0 +1,237 @@
+{
+  "status": "FIT_ONLY_REFERENCE_GINE_OOF_COMPLETE",
+  "role": "fit_only",
+  "not_independent_test": true,
+  "non_fit_potency_parsed": false,
+  "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+  "freeze_receipt_sha256": "eca659134e34732effa9758e422e73a0a4d9bbba41a39cc85a75c7a80dcc53dd",
+  "rf_oof_sha256": "8956dc065dbcfb589a633603f4a8025aec67edcd1840132edd1c9fcbfdcb7a9a",
+  "graph_inner_stop_key": "similarity_group_id",
+  "configuration": {
+    "hidden_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "architecture": "gine",
+    "attention_heads": 4,
+    "attention_dropout": 0.0,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 80,
+    "patience": 12,
+    "inner_stop_fraction": 0.2,
+    "seed": 719,
+    "huber_delta": 1.0,
+    "grad_clip_norm": 5.0
+  },
+  "device": "cuda",
+  "fold_training": [
+    {
+      "fold": 0,
+      "train_n": 4168,
+      "holdout_n": 1042,
+      "inner_train_n": 3242,
+      "inner_stop_n": 926,
+      "inner_train_similarity_groups": 796,
+      "inner_stop_similarity_groups": 200,
+      "selected_epoch": 61,
+      "epochs_ran": 73,
+      "inner_stop_mae": 0.7508324448427045
+    },
+    {
+      "fold": 1,
+      "train_n": 4168,
+      "holdout_n": 1042,
+      "inner_train_n": 3365,
+      "inner_stop_n": 803,
+      "inner_train_similarity_groups": 763,
+      "inner_stop_similarity_groups": 191,
+      "selected_epoch": 34,
+      "epochs_ran": 46,
+      "inner_stop_mae": 0.7467028256778077
+    },
+    {
+      "fold": 2,
+      "train_n": 4168,
+      "holdout_n": 1042,
+      "inner_train_n": 3562,
+      "inner_stop_n": 606,
+      "inner_train_similarity_groups": 762,
+      "inner_stop_similarity_groups": 191,
+      "selected_epoch": 14,
+      "epochs_ran": 26,
+      "inner_stop_mae": 0.8908305848495892
+    },
+    {
+      "fold": 3,
+      "train_n": 4168,
+      "holdout_n": 1042,
+      "inner_train_n": 3254,
+      "inner_stop_n": 914,
+      "inner_train_similarity_groups": 762,
+      "inner_stop_similarity_groups": 191,
+      "selected_epoch": 48,
+      "epochs_ran": 60,
+      "inner_stop_mae": 0.7780443721943289
+    },
+    {
+      "fold": 4,
+      "train_n": 4168,
+      "holdout_n": 1042,
+      "inner_train_n": 3421,
+      "inner_stop_n": 747,
+      "inner_train_similarity_groups": 761,
+      "inner_stop_similarity_groups": 191,
+      "selected_epoch": 53,
+      "epochs_ran": 65,
+      "inner_stop_mae": 0.7192134641592631
+    }
+  ],
+  "observed_oof_metrics": {
+    "egfr": {
+      "n": 4343,
+      "mae": 0.9645965311511986,
+      "spearman": 0.48322391102986373,
+      "group_macro_mae": 0.9771337139148415
+    },
+    "her2": {
+      "n": 1524,
+      "mae": 0.6834411155465848,
+      "spearman": 0.6276843543465902,
+      "group_macro_mae": 0.7545798331016453
+    },
+    "dual": {
+      "n": 657,
+      "positives": 400,
+      "prevalence": 0.60882800608828,
+      "average_precision": 0.8516042996293869
+    }
+  },
+  "per_fold": {
+    "0": {
+      "egfr": {
+        "n": 975,
+        "mae": 0.9918024264006086,
+        "spearman": 0.4215587343717836,
+        "group_macro_mae": 0.9972702000470993
+      },
+      "her2": {
+        "n": 163,
+        "mae": 0.809356116724558,
+        "spearman": 0.47498789410005654,
+        "group_macro_mae": 0.5390553980489089
+      },
+      "dual": {
+        "n": 96,
+        "positives": 67,
+        "prevalence": 0.6979166666666666,
+        "average_precision": 0.8127549245202907
+      }
+    },
+    "1": {
+      "egfr": {
+        "n": 842,
+        "mae": 0.9662977128735258,
+        "spearman": 0.47409461081212323,
+        "group_macro_mae": 0.9953661380781468
+      },
+      "her2": {
+        "n": 323,
+        "mae": 0.655896938935577,
+        "spearman": 0.6169017826931259,
+        "group_macro_mae": 0.7658249039605476
+      },
+      "dual": {
+        "n": 123,
+        "positives": 74,
+        "prevalence": 0.6016260162601627,
+        "average_precision": 0.680039902368367
+      }
+    },
+    "2": {
+      "egfr": {
+        "n": 908,
+        "mae": 1.0246704178009902,
+        "spearman": 0.3833364376041171,
+        "group_macro_mae": 0.9820419524507926
+      },
+      "her2": {
+        "n": 272,
+        "mae": 0.678392914349035,
+        "spearman": 0.6648414112441337,
+        "group_macro_mae": 0.7611021036611336
+      },
+      "dual": {
+        "n": 138,
+        "positives": 85,
+        "prevalence": 0.6159420289855072,
+        "average_precision": 0.8698203393447494
+      }
+    },
+    "3": {
+      "egfr": {
+        "n": 829,
+        "mae": 0.9445287501517311,
+        "spearman": 0.5171141646245313,
+        "group_macro_mae": 1.005140554433394
+      },
+      "her2": {
+        "n": 310,
+        "mae": 0.7531898057968399,
+        "spearman": 0.5232053415940973,
+        "group_macro_mae": 0.8470701091868199
+      },
+      "dual": {
+        "n": 97,
+        "positives": 57,
+        "prevalence": 0.5876288659793815,
+        "average_precision": 0.8441681255816946
+      }
+    },
+    "4": {
+      "egfr": {
+        "n": 789,
+        "mae": 0.8811123213820895,
+        "spearman": 0.6383269490069882,
+        "group_macro_mae": 0.904141769966219
+      },
+      "her2": {
+        "n": 456,
+        "mae": 0.6135368186200504,
+        "spearman": 0.6479873023496364,
+        "group_macro_mae": 0.7626989905133748
+      },
+      "dual": {
+        "n": 203,
+        "positives": 117,
+        "prevalence": 0.5763546798029556,
+        "average_precision": 0.9607705883783162
+      }
+    }
+  },
+  "diagnostics": {
+    "largest_holdout_group": {
+      "holdout_fold": 0,
+      "similarity_group_id": "SIM-1dce38d044104337f0bd",
+      "molecules": 727,
+      "egfr_n": 705,
+      "egfr_mae": 0.985722055675617,
+      "her2_n": 95,
+      "her2_mae": 1.0422178721109479
+    },
+    "fold0_largest_group_share": 0.6976967370441459
+  },
+  "fixed_ensemble_weight": {
+    "rf": 0.75,
+    "gine": 0.25
+  },
+  "limitations": [
+    "CV fold 0 is dominated by a 727-molecule similarity component",
+    "The 75/25 ensemble is a prespecified diagnostic, not tuned here",
+    "Inner early stopping is grouped by frozen similarity components",
+    "Calibration/threshold/validation/test potency was never parsed",
+    "Retrospective source cohort is not fresh external confirmation"
+  ]
+}

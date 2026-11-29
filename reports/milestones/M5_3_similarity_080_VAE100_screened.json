@@ -1,0 +1,93 @@
+{
+  "any_experimental_potency_parsed": false,
+  "any_model_training_recalibration_or_threshold_selection": false,
+  "candidate_count": 1000,
+  "candidate_generator": "M5.2_unconditional_SMILES_VAE_prior",
+  "ensemble_weights": {
+    "gine": 0.1,
+    "rf": 0.9
+  },
+  "frozen_pat_utility_cutoff": -1.3333364463775563,
+  "limitations": [
+    "Inferred IC50 nM is converted from predicted pIC50; no activity or concentrations were measured.",
+    "No calibrated coverage is guaranteed on generated, chemically shifted structures.",
+    "ECFP4 maximum similarity to FIT is descriptive, not verified applicability-domain coverage.",
+    "All results are in-silico screening hypotheses; experimental evaluation is required.",
+    "The M4 PAT score showed no Precision@10/20/40 increase in exploratory validation.",
+    "Do not tune frozen M4 models or calibration on M5 generated-screening outcomes."
+  ],
+  "model": "M4.11_RF90_GINE10_unchanged",
+  "non_fit_potency_parsed": false,
+  "outputs": {
+    "json": "reports\\milestones\\M5_3_similarity_080_VAE100_screened.json",
+    "scored": "reports\\milestones\\M5_3_similarity_080_VAE100_screened_scored_candidates.csv"
+  },
+  "policy": "M5.3-unchanged-M4.11-inference-only-SMILES-VAE-screen-v1",
+  "provenance": {
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "fit_cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "m4_screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "model_sha256": {
+      "gine": "1b080a02ac3f7f8a57a58291ed2b5cdf689397327079307b82a49aa1d5124369",
+      "rf_egfr": "66b59d1661bf45197461ddd8994b886ef82671a4d5ea91edfb7e626482e49455",
+      "rf_her2": "d36e157cbb2513a6900d99176e44d5ebd6c6a57157dec1ec8406a364679100d6"
+    },
+    "rdkit_version": "2026.09.1",
+    "vae_candidate_csv_sha256": "6f6cb1c0b7f31d8f47e04bee3fb9ad4b2b5e6a0caf2a3032331c95d70e74f8ce",
+    "vae_checkpoint_sha256": "665a6d4704ea5a6efe4478d436a7aae36ac8ca577d7924fa3bad5efa459c76b0",
+    "vae_generation_report_sha256": "ec43ff54cc6e9d878d2535e8754ff7d72e759852dc6030f98925b52437ad9351",
+    "vae_training_report_sha256": "b2f8f34d287f71cad754e7c43e8c7644bd49414c49c84caa54140d7704d03aa2"
+  },
+  "scored_csv_sha256": "cad1eeef001760e4d56cfb88d72730c9ba9d1b1c086935a17e37258ccccb109a",
+  "status": "M5_3_VAE_INFERENCE_ONLY_SCREEN_COMPLETE",
+  "summary": {
+    "any_chemical_review_flags": 91,
+    "both_ensemble_predictions_pic50_over_6": 649,
+    "chemical_review_flag_types": {
+      "aldehyde": 12,
+      "alkyl_halide": 62,
+      "nitro": 18
+    },
+    "egfr_ensemble_pIC50": {
+      "max": 8.68302801806372,
+      "median": 6.483463274309008,
+      "min": 4.943212813412687
+    },
+    "egfr_estimated_ic50_nM": {
+      "max": 11396.911781059045,
+      "median": 328.50143368673287,
+      "min": 2.0747796608522
+    },
+    "flagged_at_frozen_cutoff": 503,
+    "her2_ensemble_pIC50": {
+      "max": 8.011134594626446,
+      "median": 6.31306120916479,
+      "min": 4.833417862639464
+    },
+    "her2_estimated_ic50_nM": {
+      "max": 14675.13608961542,
+      "median": 486.33865739412875,
+      "min": 9.746875200557827
+    },
+    "max_tanimoto_to_fit": {
+      "max": 1.0,
+      "median": 0.434058,
+      "min": 0.123596
+    },
+    "pat_utility": {
+      "max": 0.6194536255015857,
+      "median": -1.3274619239051972,
+      "min": -3.0661642377044838
+    },
+    "scored": 1000,
+    "similarity_bands": {
+      "high_similarity_to_fit": 33,
+      "low_similarity_to_fit": 712,
+      "moderate_similarity_to_fit": 255
+    },
+    "stereochemistry_review_needed": 142
+  },
+  "top_ranked_candidate_id": "VAE1-100ee18511dbce800a7eec2a",
+  "utility_formula": "min(egfr_ensemble_pred - egfr_q95*max(egfr_RF_tree_sd,0.1), her2_ensemble_pred - her2_q95*max(her2_RF_tree_sd,0.1)) - 6"
+}

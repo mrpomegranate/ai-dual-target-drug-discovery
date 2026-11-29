@@ -1,0 +1,72 @@
+{
+  "candidate_csv_sha256": "a462c1f5d28b49afcb57e6de85e21d717e347be15ae2311b655e4714e037935a",
+  "chemistry_filters": {
+    "fragment_pool": 100,
+    "max_clogp": 6.0,
+    "max_depth": 2,
+    "max_enumerated": 30000,
+    "max_hba": 12,
+    "max_hbd": 6,
+    "max_heavy_atoms": 65,
+    "max_mw": 650.0,
+    "max_rotatable": 12,
+    "max_tpsa": 160.0,
+    "min_heavy_atoms": 12,
+    "min_mw": 180.0,
+    "requested": 1000,
+    "rounds": 8,
+    "seed": 714
+  },
+  "counts": {
+    "accepted": 1000,
+    "attempts": 8924,
+    "duplicate_generated": 52,
+    "failed_property_filter": 434,
+    "incomplete_or_invalid_tokens": 6,
+    "invalid_rdkit": 7361,
+    "known_curated": 71
+  },
+  "finetune_checkpoint_sha256": "6188cfd1f96cb7d5cdd479b9b3a7c1408ac8ffef6b03945aa6aa82e40bc12b4a",
+  "finetune_report_sha256": "d769a8a7f816bfae8c3380d9027f0c6b0ec448b1780ed7d80f75b25c4b4f7b47",
+  "generation_method": "SMILES_VAE_dual_active_finetuned_prior",
+  "model_predictions_calculated": false,
+  "nearest_dual_active_fit": {
+    "count": 1000,
+    "high_similarity_to_seed_ge_0_8": 38,
+    "max": 1.0,
+    "median": 0.5276251526251526
+  },
+  "non_fit_potency_read": false,
+  "novelty_reference_roles": [
+    "fit",
+    "calibration",
+    "threshold",
+    "validation",
+    "test"
+  ],
+  "parent_checkpoint_sha256": "fa67f9b1c85ff6b7f22834b3b12d3d484cc7116e7214d19ed2e2d7e74b4ed589",
+  "policy": "M5.4-fit-dual-active-only-finetuned-VAE300-v1",
+  "potency_roles_read": [],
+  "rdkit_version": "2026.09.1",
+  "sampling_config": {
+    "attempts": 30000,
+    "batch_size": 256,
+    "requested": 1000,
+    "seed": 714,
+    "temperature": 0.8
+  },
+  "screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+  "similarity_manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "source_dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "source_finetune_potency_roles_read": [
+    "fit"
+  ],
+  "status": "M5_4_DUAL_ACTIVE_VAE_CANDIDATES_GENERATED_NOT_SCORED",
+  "warnings": [
+    "All candidates are hypothetical; not experimentally validated.",
+    "Generator is fine-tuned on dual-active FIT labels, which overlap with predictor training molecules.",
+    "Exact novelty excludes 10,866 curated molecules, not all known chemistry.",
+    "High seed similarity may reflect memorization; low similarity may be OOD for the predictor.",
+    "M4 prediction, calibration, ranking and decision cutoff remain unchanged."
+  ]
+}

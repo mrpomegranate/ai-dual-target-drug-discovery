@@ -1,0 +1,164 @@
+{
+  "seed": 2026,
+  "jobs": [
+    {
+      "execution": {
+        "name": "egfr_a",
+        "return_code": 0,
+        "pose_count": 20,
+        "scores_kcal_mol": [
+          -7.414,
+          -7.328,
+          -7.317,
+          -7.309,
+          -7.226,
+          -7.147,
+          -7.115,
+          -7.051,
+          -7.047,
+          -6.964,
+          -6.932,
+          -6.897,
+          -6.861,
+          -6.821,
+          -6.739,
+          -6.721,
+          -6.697,
+          -6.675,
+          -6.601,
+          -6.486
+        ],
+        "poses_sha256": "268276c5419103c5897b8485eb1c5f1d0dcb05b79cdba831dcd19363cf3e4a3a",
+        "log_sha256": "1deb606feff1b99ce107239d79f464688320aa76c20ec928fa6e3f0001802d77"
+      },
+      "evaluation": {
+        "job": "egfr_a",
+        "heavy_atoms": 29,
+        "symmetry_mappings": 1,
+        "pose_count": 20,
+        "top_ranked": {
+          "job": "egfr_a",
+          "rank": 1,
+          "vina_score_kcal_mol": -7.414,
+          "experimental_rmsd_angstrom": 7.958973744708895,
+          "within_threshold": false
+        },
+        "best_rmsd": {
+          "job": "egfr_a",
+          "rank": 3,
+          "vina_score_kcal_mol": -7.317,
+          "experimental_rmsd_angstrom": 1.1193504119924134,
+          "within_threshold": true
+        },
+        "poses_within_threshold": 2,
+        "status": "NATIVE_LIKE_RETURNED_NOT_TOP1"
+      }
+    },
+    {
+      "execution": {
+        "name": "egfr_b",
+        "return_code": 0,
+        "pose_count": 20,
+        "scores_kcal_mol": [
+          -7.25,
+          -7.247,
+          -7.191,
+          -7.142,
+          -7.125,
+          -7.125,
+          -7.091,
+          -7.076,
+          -6.902,
+          -6.894,
+          -6.841,
+          -6.8,
+          -6.721,
+          -6.635,
+          -6.543,
+          -6.508,
+          -6.495,
+          -6.464,
+          -6.438,
+          -6.408
+        ],
+        "poses_sha256": "adec45e883b61db56ec2accc80b725bdb27afe7b2788d0ff3f7352156beb1823",
+        "log_sha256": "a8de5a42310bb380776f98176db178b63eb0ed764bcab31b27b8e63e84df5bec"
+      },
+      "evaluation": {
+        "job": "egfr_b",
+        "heavy_atoms": 29,
+        "symmetry_mappings": 1,
+        "pose_count": 20,
+        "top_ranked": {
+          "job": "egfr_b",
+          "rank": 1,
+          "vina_score_kcal_mol": -7.25,
+          "experimental_rmsd_angstrom": 2.9653388362534736,
+          "within_threshold": false
+        },
+        "best_rmsd": {
+          "job": "egfr_b",
+          "rank": 6,
+          "vina_score_kcal_mol": -7.125,
+          "experimental_rmsd_angstrom": 1.2693211191216651,
+          "within_threshold": true
+        },
+        "poses_within_threshold": 2,
+        "status": "NATIVE_LIKE_RETURNED_NOT_TOP1"
+      }
+    },
+    {
+      "execution": {
+        "name": "her2",
+        "return_code": 0,
+        "pose_count": 20,
+        "scores_kcal_mol": [
+          -9.929,
+          -9.568,
+          -9.465,
+          -9.4,
+          -9.287,
+          -9.134,
+          -9.091,
+          -9.075,
+          -9.059,
+          -9.028,
+          -8.949,
+          -8.888,
+          -8.878,
+          -8.78,
+          -8.766,
+          -8.765,
+          -8.765,
+          -8.698,
+          -8.647,
+          -8.598
+        ],
+        "poses_sha256": "d4d29dcb89f5e994ded473234949f3663d80e8b4216db534a2d2163eacbb6eea",
+        "log_sha256": "a38a8581c0a9fb3d60d15d64e3fccb21a3ac727ee18765b4a18a965185bf3f87"
+      },
+      "evaluation": {
+        "job": "her2",
+        "heavy_atoms": 38,
+        "symmetry_mappings": 12,
+        "pose_count": 20,
+        "top_ranked": {
+          "job": "her2",
+          "rank": 1,
+          "vina_score_kcal_mol": -9.929,
+          "experimental_rmsd_angstrom": 1.9711744628920835,
+          "within_threshold": true
+        },
+        "best_rmsd": {
+          "job": "her2",
+          "rank": 1,
+          "vina_score_kcal_mol": -9.929,
+          "experimental_rmsd_angstrom": 1.9711744628920835,
+          "within_threshold": true
+        },
+        "poses_within_threshold": 2,
+        "status": "TOP1_RECOVERED"
+      }
+    }
+  ]
+}

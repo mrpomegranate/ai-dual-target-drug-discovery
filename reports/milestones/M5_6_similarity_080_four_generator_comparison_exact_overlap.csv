@@ -1,0 +1,7 @@
+library_a,library_b,identical_smiles_overlap
+brics,vae300,0
+brics,dual20,0
+brics,dual300,0
+vae300,dual20,28
+vae300,dual300,23
+dual20,dual300,39

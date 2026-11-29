@@ -1,0 +1,151 @@
+{
+  "frozen_pat_utility_cutoff": -1.3333364463775563,
+  "limitations": [
+    "M4 validation is exploratory: source cohort has been previously inspected in M3.",
+    "The M4 test is retrospective, not independent external confirmation.",
+    "Calibrated interval and lower-bound coverage may degrade under chemical shift.",
+    "Only molecules measured for both targets support paired activity metrics.",
+    "RF tree spread is a heuristic uncertainty proxy, not a posterior probability.",
+    "Model and utility settings must not change in response to these validation metrics."
+  ],
+  "no_model_or_calibration_or_cutoff_updates": true,
+  "not_independent_confirmation": true,
+  "outputs": {
+    "groups": "reports\\milestones\\M4_10_similarity_080_dev_validation_similarity_group_metrics.csv",
+    "json": "reports\\milestones\\M4_10_similarity_080_dev_validation.json",
+    "predictions": "reports\\milestones\\M4_10_similarity_080_dev_validation_validation_predictions.csv",
+    "ranking": "reports\\milestones\\M4_10_similarity_080_dev_validation_ranking_at_k.csv"
+  },
+  "paired_dual": {
+    "deterministic_average_precision": 0.9624072061769408,
+    "frozen_cutoff_metrics": {
+      "f1": 0.8795180722891566,
+      "fn": 10,
+      "fp": 10,
+      "precision": 0.8795180722891566,
+      "predicted_positive": 83,
+      "recall": 0.8795180722891566,
+      "tn": 30,
+      "tp": 73
+    },
+    "n": 123,
+    "paired_simultaneous_95_one_sided_lower_coverage": 0.975609756097561,
+    "pat_average_precision": 0.9664107423724042,
+    "positives": 83,
+    "prevalence": 0.6747967479674797
+  },
+  "per_target": {
+    "egfr": {
+      "group_macro_mae": 0.7540725317347226,
+      "interval_90_empirical_coverage": 0.8461538461538461,
+      "interval_90_mean_width": 2.816329847600815,
+      "mae": 0.8211453101143064,
+      "measured_similarity_groups": 240,
+      "n": 871,
+      "one_sided_95_empirical_lower_coverage": 0.9609644087256027,
+      "spearman": 0.7207077128971435
+    },
+    "her2": {
+      "group_macro_mae": 0.6755896232821362,
+      "interval_90_empirical_coverage": 0.9224137931034483,
+      "interval_90_mean_width": 2.2699600968919422,
+      "mae": 0.510860863418931,
+      "measured_similarity_groups": 47,
+      "n": 348,
+      "one_sided_95_empirical_lower_coverage": 0.9683908045977011,
+      "spearman": 0.5789740666537428
+    }
+  },
+  "potency_roles_parsed": [
+    "validation"
+  ],
+  "provenance": {
+    "calibration_sha256": "0c7b51c9747a52eb22ff91e30cb03ac0709427ac076074e2304a47183c604328",
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "fit_cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "freeze_sha256": "eca659134e34732effa9758e422e73a0a4d9bbba41a39cc85a75c7a80dcc53dd",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "model_sha256": {
+      "gine": "1b080a02ac3f7f8a57a58291ed2b5cdf689397327079307b82a49aa1d5124369",
+      "rf_egfr": "66b59d1661bf45197461ddd8994b886ef82671a4d5ea91edfb7e626482e49455",
+      "rf_her2": "d36e157cbb2513a6900d99176e44d5ebd6c6a57157dec1ec8406a364679100d6"
+    },
+    "refit_sha256": "73f6bfd9aaab06433841fee39e4984508b96c85ed56ad63af0d2d5dfb59d28d0",
+    "selection_sha256": "622d2628dac49363f97936a2dfcdead8752dfd8ea6af493633f547c0bee0d505",
+    "threshold_sha256": "eb3640b629ee0cffc21942eeefb9467f7a0f35d096e55ae9e53bb067399891a7"
+  },
+  "ranking_at_k": [
+    {
+      "enrichment_over_prevalence": 1.4819277108433735,
+      "k": 10,
+      "paired_n": 123,
+      "positives": 83,
+      "precision_at_k": 1.0,
+      "ranking": "deterministic",
+      "recall_at_k": 0.12048192771084337,
+      "unique_scaffolds_at_k": 8,
+      "unique_similarity_groups_at_k": 4
+    },
+    {
+      "enrichment_over_prevalence": 1.4819277108433735,
+      "k": 20,
+      "paired_n": 123,
+      "positives": 83,
+      "precision_at_k": 1.0,
+      "ranking": "deterministic",
+      "recall_at_k": 0.24096385542168675,
+      "unique_scaffolds_at_k": 16,
+      "unique_similarity_groups_at_k": 11
+    },
+    {
+      "enrichment_over_prevalence": 1.4819277108433735,
+      "k": 40,
+      "paired_n": 123,
+      "positives": 83,
+      "precision_at_k": 1.0,
+      "ranking": "deterministic",
+      "recall_at_k": 0.4819277108433735,
+      "unique_scaffolds_at_k": 24,
+      "unique_similarity_groups_at_k": 17
+    },
+    {
+      "enrichment_over_prevalence": 1.4819277108433735,
+      "k": 10,
+      "paired_n": 123,
+      "positives": 83,
+      "precision_at_k": 1.0,
+      "ranking": "calibrated_PAT",
+      "recall_at_k": 0.12048192771084337,
+      "unique_scaffolds_at_k": 8,
+      "unique_similarity_groups_at_k": 4
+    },
+    {
+      "enrichment_over_prevalence": 1.4819277108433735,
+      "k": 20,
+      "paired_n": 123,
+      "positives": 83,
+      "precision_at_k": 1.0,
+      "ranking": "calibrated_PAT",
+      "recall_at_k": 0.24096385542168675,
+      "unique_scaffolds_at_k": 15,
+      "unique_similarity_groups_at_k": 10
+    },
+    {
+      "enrichment_over_prevalence": 1.4819277108433735,
+      "k": 40,
+      "paired_n": 123,
+      "positives": 83,
+      "precision_at_k": 1.0,
+      "ranking": "calibrated_PAT",
+      "recall_at_k": 0.4819277108433735,
+      "unique_scaffolds_at_k": 23,
+      "unique_similarity_groups_at_k": 17
+    }
+  ],
+  "status": "M4_10_EXPLORATORY_DEVELOPMENT_VALIDATION_COMPLETE",
+  "validation_molecules": 1096,
+  "weights": {
+    "gine": 0.1,
+    "rf": 0.9
+  }
+}

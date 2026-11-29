@@ -1,0 +1,57 @@
+{
+  "claim_level": "computational_screening_research_only",
+  "ensemble_weights": {
+    "gine": 0.1,
+    "rf": 0.9
+  },
+  "external_confirmation_obtained": false,
+  "fit_cv_manifest_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+  "model_files": {
+    "gine": "artifacts\\models\\M4_7_similarity_080_GINE_fit_only.pt",
+    "rf_egfr": "artifacts\\models\\M4_7_similarity_080_RF_EGFR.joblib",
+    "rf_her2": "artifacts\\models\\M4_7_similarity_080_RF_HER2.joblib"
+  },
+  "model_selection": "fit_only_OOF_balanced_MAE",
+  "model_sha256": {
+    "gine": "1b080a02ac3f7f8a57a58291ed2b5cdf689397327079307b82a49aa1d5124369",
+    "rf_egfr": "66b59d1661bf45197461ddd8994b886ef82671a4d5ea91edfb7e626482e49455",
+    "rf_her2": "d36e157cbb2513a6900d99176e44d5ebd6c6a57157dec1ec8406a364679100d6"
+  },
+  "new_model_training_or_calibration_performed": false,
+  "pat_scoring_rule": "min(egfr_ensemble_pred - egfr_q95*max(egfr_RF_tree_sd,0.1), her2_ensemble_pred - her2_q95*max(her2_RF_tree_sd,0.1)) - 6",
+  "potency_labels_read_by_freeze_script": false,
+  "report_sha256": {
+    "calibration": "0c7b51c9747a52eb22ff91e30cb03ac0709427ac076074e2304a47183c604328",
+    "freeze": "eca659134e34732effa9758e422e73a0a4d9bbba41a39cc85a75c7a80dcc53dd",
+    "refit": "73f6bfd9aaab06433841fee39e4984508b96c85ed56ad63af0d2d5dfb59d28d0",
+    "selection": "622d2628dac49363f97936a2dfcdead8752dfd8ea6af493633f547c0bee0d505",
+    "threshold": "eb3640b629ee0cffc21942eeefb9467f7a0f35d096e55ae9e53bb067399891a7",
+    "validation": "54d5189a44cf86c5f7182cd928526dba4e360bd33fa37655d531e19b59045099"
+  },
+  "similarity_cutoff": 0.8,
+  "similarity_manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "source_dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "status": "M4_11_EXPLORATORY_SCREENING_PIPELINE_FROZEN",
+  "utility_cutoff": -1.3333364463775563,
+  "validation_summary": {
+    "PAT_AP": 0.9664107423724042,
+    "deterministic_AP": 0.9624072061769408,
+    "egfr_interval_90_coverage": 0.8461538461538461,
+    "egfr_mae": 0.8211453101143064,
+    "egfr_n": 871,
+    "frozen_cutoff_f1": 0.8795180722891566,
+    "her2_interval_90_coverage": 0.9224137931034483,
+    "her2_mae": 0.510860863418931,
+    "her2_n": 348,
+    "paired_n": 123,
+    "paired_positives": 83
+  },
+  "warnings": [
+    "EGFR nominal 90% interval undercovers on exploratory validation; do not claim guaranteed coverage",
+    "The same 10,866 source molecules were used in an earlier M3 analysis; M4 development validation and retrospective test are not pristine external confirmation.",
+    "0.80 ECFP4/Tanimoto connected-component partitioning uses full-source unlabeled structures; the setting is partly transductive.",
+    "The M4 selected ensemble has only a tiny fit-only balanced-MAE advantage over RF alone.",
+    "Never tune, refit or recalibrate based on these validation results.",
+    "Predicted potency and lower bounds do not establish in vitro efficacy, binding, synthesizability, or clinical activity."
+  ]
+}

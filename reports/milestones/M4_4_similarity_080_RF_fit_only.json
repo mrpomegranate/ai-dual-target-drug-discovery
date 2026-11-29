@@ -1,0 +1,166 @@
+{
+  "configuration": {
+    "algorithm": "RandomForestRegressor",
+    "fingerprint_bits": 2048,
+    "include_chirality": true,
+    "max_features": "sqrt",
+    "n_estimators": 200,
+    "n_jobs": -1,
+    "per_target_models": true,
+    "prior_m3_tuning_not_reused": true,
+    "radius": 2,
+    "random_state": 714
+  },
+  "data_role": "fit_only",
+  "diagnostics": {
+    "fold0_largest_group_share": 0.6976967370441459,
+    "largest_holdout_group": {
+      "egfr_mae": 0.8772643157274721,
+      "egfr_n": 705,
+      "her2_mae": 0.8848773217347071,
+      "her2_n": 95,
+      "holdout_fold": 0,
+      "molecules": 727,
+      "similarity_group_id": "SIM-1dce38d044104337f0bd"
+    }
+  },
+  "non_fit_potency_parsed": false,
+  "not_an_independent_test": true,
+  "observed_oof_metrics": {
+    "dual": {
+      "average_precision": 0.8799605329531607,
+      "n": 657,
+      "positives": 400,
+      "prevalence": 0.60882800608828
+    },
+    "egfr": {
+      "group_macro_mae": 0.7943904048422842,
+      "mae": 0.803690902417428,
+      "n": 4343,
+      "spearman": 0.695191951434557
+    },
+    "her2": {
+      "group_macro_mae": 0.6522242545563098,
+      "mae": 0.6037267518914896,
+      "n": 1524,
+      "spearman": 0.7092011331086474
+    }
+  },
+  "per_fold": {
+    "0": {
+      "dual": {
+        "average_precision": 0.8330415111610161,
+        "n": 96,
+        "positives": 67,
+        "prevalence": 0.6979166666666666
+      },
+      "egfr": {
+        "group_macro_mae": 0.8289728934198035,
+        "mae": 0.8746266246399551,
+        "n": 975,
+        "spearman": 0.608102870777071
+      },
+      "her2": {
+        "group_macro_mae": 0.4775763392198257,
+        "mae": 0.7029931761685976,
+        "n": 163,
+        "spearman": 0.5109191514279657
+      }
+    },
+    "1": {
+      "dual": {
+        "average_precision": 0.718095036032632,
+        "n": 123,
+        "positives": 74,
+        "prevalence": 0.6016260162601627
+      },
+      "egfr": {
+        "group_macro_mae": 0.8317322480834202,
+        "mae": 0.8457249598465857,
+        "n": 842,
+        "spearman": 0.6610030121315651
+      },
+      "her2": {
+        "group_macro_mae": 0.7247002669629915,
+        "mae": 0.5975790629731919,
+        "n": 323,
+        "spearman": 0.6635130992481801
+      }
+    },
+    "2": {
+      "dual": {
+        "average_precision": 0.840066405100966,
+        "n": 138,
+        "positives": 85,
+        "prevalence": 0.6159420289855072
+      },
+      "egfr": {
+        "group_macro_mae": 0.7534978744847798,
+        "mae": 0.7768118103753253,
+        "n": 908,
+        "spearman": 0.7410842135639625
+      },
+      "her2": {
+        "group_macro_mae": 0.6071425386943563,
+        "mae": 0.5734364735488368,
+        "n": 272,
+        "spearman": 0.7584638072415351
+      }
+    },
+    "3": {
+      "dual": {
+        "average_precision": 0.8913531030917454,
+        "n": 97,
+        "positives": 57,
+        "prevalence": 0.5876288659793815
+      },
+      "egfr": {
+        "group_macro_mae": 0.7962384544093777,
+        "mae": 0.7875694710961108,
+        "n": 829,
+        "spearman": 0.6831040595200197
+      },
+      "her2": {
+        "group_macro_mae": 0.7774735993410348,
+        "mae": 0.6997077118557851,
+        "n": 310,
+        "spearman": 0.6507275620406299
+      }
+    },
+    "4": {
+      "dual": {
+        "average_precision": 0.9711187263039723,
+        "n": 203,
+        "positives": 117,
+        "prevalence": 0.5763546798029556
+      },
+      "egfr": {
+        "group_macro_mae": 0.763439187709437,
+        "mae": 0.7190468930603774,
+        "n": 789,
+        "spearman": 0.7472795945299853
+      },
+      "her2": {
+        "group_macro_mae": 0.6126537233847825,
+        "mae": 0.5254156433031375,
+        "n": 456,
+        "spearman": 0.7720381550778399
+      }
+    }
+  },
+  "provenance": {
+    "cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "freeze_receipt_sha256": "eca659134e34732effa9758e422e73a0a4d9bbba41a39cc85a75c7a80dcc53dd",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "rdkit_version": "2026.09.1"
+  },
+  "status": "FIT_ONLY_REFERENCE_RF_OOF_COMPLETE",
+  "warnings": [
+    "Fold 0 holdout is concentrated in a 727-molecule chemical component.",
+    "Aggregate MAE is molecule-weighted; group macro MAE weights each group equally.",
+    "Dual AP uses only paired experimentally labeled fit-only OOF molecules.",
+    "This is a fixed reference model, not tuned RF, GINE, ensemble, or calibrated utility.",
+    "The M4 historical source cohort is not an independent external test."
+  ]
+}

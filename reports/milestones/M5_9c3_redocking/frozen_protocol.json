@@ -1,0 +1,98 @@
+{
+  "status": "FROZEN_REFERENCE_REDOCKING_PROTOCOL",
+  "vina_version": "AutoDock Vina v1.2.7",
+  "settings": {
+    "scoring": "vina",
+    "seed": 714,
+    "cpu": 8,
+    "exhaustiveness": 32,
+    "num_modes": 20,
+    "energy_range": 5
+  },
+  "inputs_sha256": {
+    "reports\\milestones\\M5_9a_receptor_chain_and_pocket_audit.json": "b4e17841b2b3c9c8d455bb1867fa1cb2e81dcfbd638c94714d2fd946edfb18e2",
+    "tools\\autodock-vina\\vina.exe": "e0c4b2715e0c1a74f6e92d0f3be0328ac97542eafbc111e6b1efad897a73cce5",
+    "data\\structures\\m5_9a\\extracted\\1M17_chainA_box_PROPOSAL.txt": "e6d095f83cc2d6298b08f005b24c806b79ffa06ff2cc98d4b36b8d8417790fb9",
+    "data\\structures\\m5_9a\\extracted\\1M17_chainA_AQ4_reference.pdb": "9e4314ce3696dc68e49b42d163c916c7c7796d6d74bf847bee3605e95395f2b3",
+    "data\\structures\\m5_9a\\extracted\\3RCD_chainA_box_PROPOSAL.txt": "aab7b00b9b4356d6d028f8454e4a6ba903238308328b78ef43efe7a18e035b9a",
+    "data\\structures\\m5_9a\\extracted\\3RCD_chainA_03P_reference.pdb": "92d540c4cc68f304c6f7187ceb6297adb27bbdd338fb47d7c48d8bc54aee5217",
+    "data\\structures\\m5_9b4e\\egfr_a_receptor.pdbqt": "4eb04ed2342562933abd95121b59a83944f6e3a7140d4d0fa83466596a126af9",
+    "data\\structures\\m5_9c2d\\AQ4_ligand.pdbqt": "3926337d0c3115be76d263cb8e32f0be1a4550d503b92d9599672bbaccc7c30a",
+    "data\\structures\\m5_9c2b\\AQ4_experimental.sdf": "a5dd9a5461df31fe09e512160f733aa8f4350ce3ea7fb76952a7697206a5475f",
+    "data\\structures\\m5_9c2c\\AQ4_independent.sdf": "075fb1b318eb73937e48779f95ee34ae7f4bdb56307dbb9f957af04c3e3eea22",
+    "data\\structures\\m5_9b4e\\egfr_b_receptor.pdbqt": "e96f80b8f130fbd575e65cc0fe25a1f1d85779756706dcba860cd11925a0cd91",
+    "data\\structures\\m5_9b4e\\her2_receptor.pdbqt": "b79e9d3c2b71262184430307babe1e9880a78ed4b77641dde0f1e60dae8559c1",
+    "data\\structures\\m5_9c2d\\03P_ligand.pdbqt": "c5050be5d6654867590f10588433b2e9a18ad3452d05909ea6dc3a464a524d95",
+    "data\\structures\\m5_9c2b\\03P_experimental.sdf": "c85749f8c8db0ebed90e27dec0e767f8fd59d3700e415224ae1ebca27693fc8e",
+    "data\\structures\\m5_9c2c\\03P_independent.sdf": "acf988dcd02321e0f5f038f516125d9512ea0d5b9fd85183de5abc85c1045623"
+  },
+  "jobs": [
+    {
+      "name": "egfr_a",
+      "target": "egfr",
+      "ligand": "AQ4",
+      "receptor_path": "data\\structures\\m5_9b4e\\egfr_a_receptor.pdbqt",
+      "ligand_path": "data\\structures\\m5_9c2d\\AQ4_ligand.pdbqt",
+      "reference_path": "data\\structures\\m5_9c2b\\AQ4_experimental.sdf",
+      "box": {
+        "center_x": 22.0137,
+        "center_y": 0.2528,
+        "center_z": 52.794,
+        "size_x": 27.709,
+        "size_y": 24.0,
+        "size_z": 24.0
+      },
+      "poses_path": "reports\\milestones\\M5_9c3_redocking\\egfr_a_poses.pdbqt",
+      "log_path": "reports\\milestones\\M5_9c3_redocking\\egfr_a_vina.log"
+    },
+    {
+      "name": "egfr_b",
+      "target": "egfr",
+      "ligand": "AQ4",
+      "receptor_path": "data\\structures\\m5_9b4e\\egfr_b_receptor.pdbqt",
+      "ligand_path": "data\\structures\\m5_9c2d\\AQ4_ligand.pdbqt",
+      "reference_path": "data\\structures\\m5_9c2b\\AQ4_experimental.sdf",
+      "box": {
+        "center_x": 22.0137,
+        "center_y": 0.2528,
+        "center_z": 52.794,
+        "size_x": 27.709,
+        "size_y": 24.0,
+        "size_z": 24.0
+      },
+      "poses_path": "reports\\milestones\\M5_9c3_redocking\\egfr_b_poses.pdbqt",
+      "log_path": "reports\\milestones\\M5_9c3_redocking\\egfr_b_vina.log"
+    },
+    {
+      "name": "her2",
+      "target": "her2",
+      "ligand": "03P",
+      "receptor_path": "data\\structures\\m5_9b4e\\her2_receptor.pdbqt",
+      "ligand_path": "data\\structures\\m5_9c2d\\03P_ligand.pdbqt",
+      "reference_path": "data\\structures\\m5_9c2b\\03P_experimental.sdf",
+      "box": {
+        "center_x": 13.0477,
+        "center_y": 1.8101,
+        "center_z": 28.1689,
+        "size_x": 24.0,
+        "size_y": 24.163,
+        "size_z": 24.0
+      },
+      "poses_path": "reports\\milestones\\M5_9c3_redocking\\her2_poses.pdbqt",
+      "log_path": "reports\\milestones\\M5_9c3_redocking\\her2_vina.log"
+    }
+  ],
+  "evaluation": {
+    "threshold_angstrom": 2.0,
+    "alignment": false,
+    "symmetry_aware": true,
+    "primary": "top_ranked_pose_rmsd",
+    "secondary": "minimum_rmsd_among_returned_poses"
+  },
+  "assumptions": [
+    "Dry rigid receptors; neutral ligands; TAK-285 protonation provisional",
+    "Original cognate-ligand-centered boxes; independent ligand conformers",
+    "Single seed baseline; no candidate docking authorization",
+    "Prepared receptor boundary and histidine assumptions remain limitations"
+  ]
+}

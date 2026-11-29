@@ -1,0 +1,32 @@
+{
+  "status": "SCORE_AGGREGATION_COMPLETE_STRUCTURAL_ANALYSIS_PENDING",
+  "source_sha256": {
+    "reports\\milestones\\M5_10b_docking\\frozen_protocol.json": "c1fc1d1c47d8ac9985a28ebc42722483fc00d491588b7474617eca56e354ac64",
+    "reports\\milestones\\M5_10b_docking\\execution_summary.json": "a8332151b5ad3bc921860c5870de61ca5fafbc0b2afd671f7c0822e38d2b932c",
+    "reports\\milestones\\M5_8_similarity_080_shortlist_characterization_candidate_characterization.csv": "df4f920343883699650d51a42d17348d2153a5ec5270844def1091a15b150a29"
+  },
+  "completed_jobs": 258,
+  "total_poses": 5146,
+  "pose_count_distribution": {
+    "18": 1,
+    "19": 12,
+    "20": 245
+  },
+  "state_target_count": 86,
+  "parent_count": 20,
+  "alternative_state_target_count": 46,
+  "policy": "Median top-ranked Vina score over three fixed seeds; baseline and alternative states separate; original shortlist order preserved.",
+  "limitations": [
+    "Scores are not experimental affinities or potency.",
+    "Score consistency does not establish pose consistency.",
+    "Protonation contrasts also include starting-conformer effects; populations unknown.",
+    "Single baseline state per parent, not necessarily dominant in solution.",
+    "No structural filtering, reranking, or cross-target composite score."
+  ],
+  "output_hashes": {
+    "candidate_metrics.csv": "b0a45bcec4bb5b5abe5b5dc99ec9265f740868b6a0f240163146ad1fac3413b8",
+    "job_metrics.csv": "3b6733223c6dd69cebcb739a5fa936da254575a44212a7cfa7315c625847fe3f",
+    "protonation_sensitivity.csv": "7a37aac09ce317c4b0b482cd3f4ec7bd33243f2130a573510ba5fd5e845d9db6",
+    "state_target_metrics.csv": "1b0d3a153e5985b22e2b1b11cf0c6415b612d0049eb435938c46a481c21024c4"
+  }
+}

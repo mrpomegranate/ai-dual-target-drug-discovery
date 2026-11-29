@@ -1,0 +1,40 @@
+{
+  "candidate_report_sha256": "bdecc6ade804f32939d1077e4e6b58d9401ab0542af1bd1b4dc2e75078954653",
+  "cv_holdout_counts": {
+    "0": 1042,
+    "1": 1042,
+    "2": 1042,
+    "3": 1042,
+    "4": 1042
+  },
+  "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "fit_activity_report_sha256": "542aaed6198f1261f121108e11b54191762a28df3f137fb68c6768c5d21bb92a",
+  "fit_cv_manifest_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+  "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "policy": "M4.0-morgan2-2048-chiral-scaffold-union-tanimoto-components-v1",
+  "read_potency_in_freeze_step": false,
+  "role_counts": {
+    "calibration": 1737,
+    "fit": 5210,
+    "test": 1086,
+    "threshold": 1737,
+    "validation": 1096
+  },
+  "rules": [
+    "No change to M2.1/M3 original frozen benchmark",
+    "All model/hyperparameter selection uses M4 FIT CV only",
+    "Calibration and threshold sets are separate; no tuning on those labels",
+    "New validation is exploratory and new test is retrospective (same previously seen source cohort)",
+    "No independent external confirmation is claimed",
+    "No posthoc threshold/seed/grouping changes based on model performance"
+  ],
+  "seed": 714,
+  "status": "FROZEN_FOR_FIT_ONLY_DEVELOPMENT",
+  "structural_report_sha256": "741e912dbe5a120f87fb654d83b499da62b73f5b9721b3bd21637aed41dfe31e",
+  "tanimoto_cutoff": 0.8,
+  "test_status": "RETROSPECTIVE_NOT_PRISTINE",
+  "warnings_retained": [
+    "fold 0 holdout dominated by largest chemical component",
+    "fold 0: >50% holdout in one similarity component; use group-level diagnostics"
+  ]
+}

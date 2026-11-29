@@ -1,0 +1,27 @@
+{
+  "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "largest_group_fraction": 0.12313638873550524,
+  "largest_group_molecules": 1338,
+  "molecules": 10866,
+  "old_m3_test_is_consumed": true,
+  "original_scaffolds": 3895,
+  "policy": "M4.0-morgan2-2048-chiral-scaffold-union-tanimoto-components-v1",
+  "rdkit_version": "2026.09.1",
+  "similarity_edges_above_cutoff": 31096,
+  "similarity_groups": 1759,
+  "status": "feasibility_only_not_frozen",
+  "tanimoto_threshold": 0.75,
+  "top_10_component_sizes": [
+    1338,
+    889,
+    828,
+    177,
+    149,
+    140,
+    132,
+    128,
+    102,
+    98
+  ],
+  "uses_potency_for_grouping_or_assignment": false
+}

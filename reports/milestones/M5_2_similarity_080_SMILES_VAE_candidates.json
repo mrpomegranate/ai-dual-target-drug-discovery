@@ -1,0 +1,62 @@
+{
+  "candidate_csv": "reports\\milestones\\M5_2_similarity_080_SMILES_VAE_candidates_candidates.csv",
+  "candidate_csv_sha256": "d6d9722592e0e06c83b55c1dc1efb326deeb10b5fab80a9916a83ebe14620062",
+  "chemistry_filters": {
+    "fragment_pool": 100,
+    "max_clogp": 6.0,
+    "max_depth": 2,
+    "max_enumerated": 30000,
+    "max_hba": 12,
+    "max_hbd": 6,
+    "max_heavy_atoms": 65,
+    "max_mw": 650.0,
+    "max_rotatable": 12,
+    "max_tpsa": 160.0,
+    "min_heavy_atoms": 12,
+    "min_mw": 180.0,
+    "requested": 1000,
+    "rounds": 8,
+    "seed": 714
+  },
+  "counts": {
+    "accepted": 1000,
+    "attempts": 16504,
+    "duplicate_generated": 23,
+    "failed_property_filter": 250,
+    "incomplete_or_invalid_tokens": 354,
+    "invalid_rdkit": 14850,
+    "known_curated": 27
+  },
+  "generation_method": "SMILES_VAE_prior",
+  "model_predictions_calculated": false,
+  "novelty_reference_roles": [
+    "fit",
+    "calibration",
+    "threshold",
+    "validation",
+    "test"
+  ],
+  "policy": "M5.2-fit-only-label-free-char-smiles-vae-prior-sampling-v1",
+  "potency_roles_read": [],
+  "rdkit_version": "2026.09.1",
+  "sampling_config": {
+    "attempts": 30000,
+    "batch_size": 256,
+    "requested": 1000,
+    "seed": 714,
+    "temperature": 0.8
+  },
+  "screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+  "similarity_manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "source_dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "status": "M5_2_VAE_CANDIDATES_GENERATED_NOT_SCORED",
+  "vae_checkpoint_sha256": "9e5a698ea04bb936e555c2b99eb6b69a9894ef2161dc7f01c2bdcb79306969b3",
+  "vae_train_report_sha256": "94ec388eef77a6c38e9e01a0495045554929a264fc7dd5bb88d5bd218f03810e",
+  "warnings": [
+    "Pure prior sampling from a character SMILES VAE may have low validity/novelty.",
+    "Exact novelty is only against 10,866 curated structures.",
+    "The same M5.0 descriptor filters are used, not toxicity/synthesis criteria.",
+    "No target potency, calibration or model predictions used during VAE training/generation.",
+    "A separate M5.3 scorer must validate VAE candidates before applying M4 models."
+  ]
+}

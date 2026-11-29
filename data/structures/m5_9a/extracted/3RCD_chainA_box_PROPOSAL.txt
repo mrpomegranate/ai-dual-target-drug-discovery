@@ -1,0 +1,7 @@
+# M5.9a proposed ligand-centered bounding box; NOT validated
+center_x = 13.0477
+center_y = 1.8101
+center_z = 28.1689
+size_x = 24.0000
+size_y = 24.1630
+size_z = 24.0000

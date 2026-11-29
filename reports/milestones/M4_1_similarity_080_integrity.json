@@ -1,0 +1,211 @@
+{
+  "candidate_tanimoto_cutoff": 0.8,
+  "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "does_not_read_potency": true,
+  "fit_cv_folds": [
+    {
+      "fit_molecules": 4168,
+      "fold": 0,
+      "holdout_egfr": 975,
+      "holdout_her2": 163,
+      "holdout_max_group_fraction": 0.697697,
+      "holdout_molecules": 1042,
+      "holdout_paired": 96,
+      "holdout_similarity_groups": 206,
+      "train_egfr": 3368,
+      "train_her2": 1361,
+      "train_paired": 561
+    },
+    {
+      "fit_molecules": 4168,
+      "fold": 1,
+      "holdout_egfr": 842,
+      "holdout_her2": 323,
+      "holdout_max_group_fraction": 0.137236,
+      "holdout_molecules": 1042,
+      "holdout_paired": 123,
+      "holdout_similarity_groups": 248,
+      "train_egfr": 3501,
+      "train_her2": 1201,
+      "train_paired": 534
+    },
+    {
+      "fit_molecules": 4168,
+      "fold": 2,
+      "holdout_egfr": 908,
+      "holdout_her2": 272,
+      "holdout_max_group_fraction": 0.105566,
+      "holdout_molecules": 1042,
+      "holdout_paired": 138,
+      "holdout_similarity_groups": 249,
+      "train_egfr": 3435,
+      "train_her2": 1252,
+      "train_paired": 519
+    },
+    {
+      "fit_molecules": 4168,
+      "fold": 3,
+      "holdout_egfr": 829,
+      "holdout_her2": 310,
+      "holdout_max_group_fraction": 0.080614,
+      "holdout_molecules": 1042,
+      "holdout_paired": 97,
+      "holdout_similarity_groups": 249,
+      "train_egfr": 3514,
+      "train_her2": 1214,
+      "train_paired": 560
+    },
+    {
+      "fit_molecules": 4168,
+      "fold": 4,
+      "holdout_egfr": 789,
+      "holdout_her2": 456,
+      "holdout_max_group_fraction": 0.078695,
+      "holdout_molecules": 1042,
+      "holdout_paired": 203,
+      "holdout_similarity_groups": 250,
+      "train_egfr": 3554,
+      "train_her2": 1068,
+      "train_paired": 454
+    }
+  ],
+  "fit_cv_manifest_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+  "fit_cv_n_folds": 5,
+  "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "molecule_count": 10866,
+  "next_gate": "Review structural report; separately audit positive/negative labels on fit-only before model tuning; do not use test potency for decisions",
+  "observed_maximum_cross_role_tanimoto": 0.7978723404255319,
+  "previous_pairwise_verification_passed": true,
+  "retrospective_test_is_not_pristine": true,
+  "role_audit": {
+    "calibration": {
+      "egfr_labels_available": 1448,
+      "her2_labels_available": 508,
+      "largest_component_fraction": 0.314335,
+      "largest_component_size": 546,
+      "molecules": 1737,
+      "original_scaffolds": 616,
+      "paired_labels_available": 219,
+      "similarity_groups": 396,
+      "top_three_fraction": 0.37536,
+      "top_three_groups": [
+        {
+          "group": "SIM-7ad7ca3df55113dd1c61",
+          "molecules": 546
+        },
+        {
+          "group": "SIM-c1b4aec9f8b141c10124",
+          "molecules": 60
+        },
+        {
+          "group": "SIM-cf1fdcaaa113549c3c33",
+          "molecules": 46
+        }
+      ]
+    },
+    "fit": {
+      "egfr_labels_available": 4343,
+      "her2_labels_available": 1524,
+      "largest_component_fraction": 0.139539,
+      "largest_component_size": 727,
+      "molecules": 5210,
+      "original_scaffolds": 1858,
+      "paired_labels_available": 657,
+      "similarity_groups": 1202,
+      "top_three_fraction": 0.1881,
+      "top_three_groups": [
+        {
+          "group": "SIM-1dce38d044104337f0bd",
+          "molecules": 727
+        },
+        {
+          "group": "SIM-463f6a13a49dd4e54967",
+          "molecules": 143
+        },
+        {
+          "group": "SIM-ab2052ae80378556fe4e",
+          "molecules": 110
+        }
+      ]
+    },
+    "test": {
+      "egfr_labels_available": 905,
+      "her2_labels_available": 318,
+      "largest_component_fraction": 0.138122,
+      "largest_component_size": 150,
+      "molecules": 1086,
+      "original_scaffolds": 396,
+      "paired_labels_available": 137,
+      "similarity_groups": 249,
+      "top_three_fraction": 0.311234,
+      "top_three_groups": [
+        {
+          "group": "SIM-4c2ee3590890a7814234",
+          "molecules": 150
+        },
+        {
+          "group": "SIM-20f4e2c11cd9bc61794f",
+          "molecules": 112
+        },
+        {
+          "group": "SIM-c86ca9c9784834f276f4",
+          "molecules": 76
+        }
+      ]
+    },
+    "threshold": {
+      "egfr_labels_available": 1448,
+      "her2_labels_available": 508,
+      "largest_component_fraction": 0.157743,
+      "largest_component_size": 274,
+      "molecules": 1737,
+      "original_scaffolds": 635,
+      "paired_labels_available": 219,
+      "similarity_groups": 387,
+      "top_three_fraction": 0.261946,
+      "top_three_groups": [
+        {
+          "group": "SIM-0e4ea9318d82a59687ce",
+          "molecules": 274
+        },
+        {
+          "group": "SIM-66101de023356ce7f07e",
+          "molecules": 102
+        },
+        {
+          "group": "SIM-16ccb3836768ac22611b",
+          "molecules": 79
+        }
+      ]
+    },
+    "validation": {
+      "egfr_labels_available": 871,
+      "her2_labels_available": 348,
+      "largest_component_fraction": 0.205292,
+      "largest_component_size": 225,
+      "molecules": 1096,
+      "original_scaffolds": 390,
+      "paired_labels_available": 123,
+      "similarity_groups": 241,
+      "top_three_fraction": 0.337591,
+      "top_three_groups": [
+        {
+          "group": "SIM-ff004549247cb50ddd8f",
+          "molecules": 225
+        },
+        {
+          "group": "SIM-c8349ce44a0f5e1d656a",
+          "molecules": 90
+        },
+        {
+          "group": "SIM-311608f1b960c2da0ce8",
+          "molecules": 55
+        }
+      ]
+    }
+  },
+  "status": "structural_audit_complete_not_frozen",
+  "warnings": [
+    "fold 0 holdout dominated by largest chemical component"
+  ]
+}

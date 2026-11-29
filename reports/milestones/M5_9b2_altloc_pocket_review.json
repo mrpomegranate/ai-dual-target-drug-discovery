@@ -1,0 +1,41 @@
+{
+  "next_gate": "Review EGFR near-pocket alternate conformations and select a documented receptor variant before docking",
+  "no_docking_or_candidate_selection": true,
+  "no_receptor_modifications": true,
+  "output_csv": "reports\\milestones\\M5_9b2_altloc_pocket_review_excluded_atoms.csv",
+  "output_csv_sha256": "3e28d8104f2d4b32ac6ecfe2f47a273c166059ddc05487f8fb7605e6aba66576",
+  "source": {
+    "m59a_report_sha256": "b4e17841b2b3c9c8d455bb1867fa1cb2e81dcfbd638c94714d2fd946edfb18e2",
+    "m59b_report_sha256": "05428c58bf68cc9ed2d5290652381c525273942a05b96357534d0986ba32bc91",
+    "raw_pdb_sha256": {
+      "egfr": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e",
+      "her2": "4c2efb08c0d1719f11c0346bd04393f9251b30ecb4f46db045827daef34f0c12"
+    }
+  },
+  "status": "M5_9B2_ALTLOC_COORDINATES_AUDITED_NOT_DOCKING_READY",
+  "summary": [
+    {
+      "excluded_altloc_atoms": 14,
+      "excluded_within_6A": 7,
+      "interpretation": "manual_pocket_conformation_review_required",
+      "near_altloc_residues": [
+        "ASP 831",
+        "CYS 751"
+      ],
+      "near_atoms_with_selected_counterpart": 7,
+      "near_atoms_without_selected_counterpart": 0,
+      "near_excluded_more_occupied_than_selected": 0,
+      "target": "egfr"
+    },
+    {
+      "excluded_altloc_atoms": 0,
+      "excluded_within_6A": 0,
+      "interpretation": "no_excluded_altloc_in_6A",
+      "near_altloc_residues": [],
+      "near_atoms_with_selected_counterpart": 0,
+      "near_atoms_without_selected_counterpart": 0,
+      "near_excluded_more_occupied_than_selected": 0,
+      "target": "her2"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "candidate_csv": "reports\\milestones\\M5_0_similarity_080_BRICS_candidates_candidates.csv",
+  "candidate_csv_sha256": "e3e8765fcd16c54385fc59a7ae4d11ec8ba54f0a85417a43905d4bdb02e0e0f7",
+  "config": {
+    "fragment_pool": 100,
+    "max_clogp": 6.0,
+    "max_depth": 2,
+    "max_enumerated": 30000,
+    "max_hba": 12,
+    "max_hbd": 6,
+    "max_heavy_atoms": 65,
+    "max_mw": 650.0,
+    "max_rotatable": 12,
+    "max_tpsa": 160.0,
+    "min_heavy_atoms": 12,
+    "min_mw": 180.0,
+    "requested": 1000,
+    "rounds": 8,
+    "seed": 714
+  },
+  "counts": {
+    "accepted": 1000,
+    "enumerated": 1223,
+    "failed_property_filter": 223
+  },
+  "fingerprint_reference": "all 5,210 fit-only molecules",
+  "fragment_pool_sha256": "8e9fad970a61569c7757247cc22d5bb3a378ad3983a738c7251dfaacf5e23c92",
+  "fragments_available": 318,
+  "known_curated_molecules": 10866,
+  "model_predictions_calculated": false,
+  "novelty_reference_roles": [
+    "fit",
+    "calibration",
+    "threshold",
+    "validation",
+    "test"
+  ],
+  "policy": "M5.0-fit-dual-active-brics-recombination-v1",
+  "potency_roles_read": [
+    "fit"
+  ],
+  "rdkit_version": "2026.09.1",
+  "screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+  "seed_ids_sha256": "864abb199de09cdeff065b0bde579e6a73fcf45305b01740032ebcf26cd582be",
+  "seed_molecules": 400,
+  "similarity_manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+  "source_dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+  "status": "M5_0_CANDIDATES_GENERATED_NOT_SCORED",
+  "warnings": [
+    "Exact novelty is relative to the 10,866 curated molecules only, not the known chemical universe.",
+    "BRICS chemical validity does not demonstrate synthesis feasibility, safety or potency.",
+    "Unassigned stereocenters are reported but not silently assigned.",
+    "Similarity to fit molecules is an applicability proxy, not calibration or activity evidence.",
+    "Candidate properties are exploratory filters, not validated medicinal chemistry rules."
+  ]
+}
