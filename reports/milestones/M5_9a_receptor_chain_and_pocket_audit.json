@@ -1,0 +1,309 @@
+{
+  "manual_review_required": true,
+  "models_or_candidates_modified": false,
+  "potency_labels_parsed": false,
+  "prior_provenance": {
+    "curated_dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "m4_screening_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+    "m58_csv_sha256": "df4f920343883699650d51a42d17348d2153a5ec5270844def1091a15b150a29",
+    "m58_report_sha256": "e79529a8d955df85d9f27babb1fe602d0c487fb9298f0f4e025a264e2dbf10da",
+    "m58_sdf_sha256": "0d80fff6e029fac77bdcb0330674306a236dc80f22bc4f8251437669c4402b15",
+    "shortlist_sha256": "ca09df357c680081b4ca47a48712a671714914c69f447f7f1fca36f82eac7d7e"
+  },
+  "protocol": {
+    "altloc_policy": "retain blank/A; report excluded alternates; fail on ligand alternates",
+    "box_min_side_angstrom": 24.0,
+    "box_padding_angstrom_each_side": 6.0,
+    "docking_and_redocking": "NOT PERFORMED",
+    "fixed_chains": [
+      {
+        "expected_resolution_angstrom": 2.6,
+        "ligand_heavy_atom_count": 29,
+        "ligand_resname": "AQ4",
+        "ligand_resseq": 999,
+        "pdb_id": "1M17",
+        "protein_chain": "A",
+        "target": "egfr"
+      },
+      {
+        "expected_resolution_angstrom": 3.21,
+        "ligand_heavy_atom_count": 38,
+        "ligand_resname": "03P",
+        "ligand_resseq": 9001,
+        "pdb_id": "3RCD",
+        "protein_chain": "A",
+        "target": "her2"
+      }
+    ],
+    "loop_repair": "NOT PERFORMED",
+    "pocket_contact_angstrom": 4.0,
+    "protein_policy": "only ATOM records of explicitly chosen chain",
+    "protonation_and_charge": "NOT PERFORMED",
+    "reference_ligand_policy": "unmodified co-crystal ligand HETATM coordinates + ligand CONECT",
+    "water_policy": "excluded from protein extract but counted in audit"
+  },
+  "receptors": [
+    {
+      "charge_assigned": false,
+      "co_crystal_ligand": "AQ4",
+      "co_crystal_ligand_resseq": 999,
+      "docking_ready": false,
+      "ligand_copies_in_original_asymmetric_unit": [
+        "A:999"
+      ],
+      "manual_review_required": true,
+      "missing_residues_reported_by_depositors": [
+        "GLY 666",
+        "SER 667",
+        "HIS 668",
+        "MET 669",
+        "ALA 670",
+        "SER 671",
+        "LEU 965",
+        "PRO 966",
+        "SER 967",
+        "PRO 968",
+        "THR 969",
+        "ASP 970",
+        "SER 971",
+        "ASN 972",
+        "PHE 973",
+        "TYR 974",
+        "ARG 975",
+        "ALA 976",
+        "GLN 996",
+        "GLN 997",
+        "GLY 998"
+      ],
+      "other_hetero_atoms_excluded": 0,
+      "output_files": {
+        "box": {
+          "path": "data\\structures\\m5_9a\\extracted\\1M17_chainA_box_PROPOSAL.txt",
+          "sha256": "e6d095f83cc2d6298b08f005b24c806b79ffa06ff2cc98d4b36b8d8417790fb9"
+        },
+        "ligand": {
+          "path": "data\\structures\\m5_9a\\extracted\\1M17_chainA_AQ4_reference.pdb",
+          "sha256": "9e4314ce3696dc68e49b42d163c916c7c7796d6d74bf847bee3605e95395f2b3"
+        },
+        "protein": {
+          "path": "data\\structures\\m5_9a\\extracted\\1M17_chainA_protein_only.pdb",
+          "sha256": "046b076a9cc7f0ca1f2a3cfaa1322b3bc4fff94b552523baadea3030e09dd0db"
+        }
+      },
+      "pdb_id": "1M17",
+      "pocket_protein_heavy_atoms_within_4A": 33,
+      "pocket_residues_within_4A": [
+        "LEU 694",
+        "ALA 719",
+        "LYS 721",
+        "GLU 738",
+        "LEU 764",
+        "THR 766",
+        "GLN 767",
+        "LEU 768",
+        "MET 769",
+        "PRO 770",
+        "PHE 771",
+        "GLY 772",
+        "LEU 820",
+        "THR 830",
+        "ASP 831"
+      ],
+      "proposed_vina_box_angstrom": {
+        "center_x": 22.0137,
+        "center_y": 0.2528,
+        "center_z": 52.794,
+        "size_x": 27.709,
+        "size_y": 24.0,
+        "size_z": 24.0
+      },
+      "protein_altloc_atoms_excluded": 14,
+      "protein_atoms_written": 2497,
+      "protein_chain": "A",
+      "protein_residues_observed": 312,
+      "protonated": false,
+      "redocking_validated": false,
+      "reference_ligand_conect_records": 29,
+      "resolution_angstrom": 2.6,
+      "selected_ligand_atoms_written": 29,
+      "selected_ligand_heavy_atoms": 29,
+      "source_raw": {
+        "path": "data\\structures\\m5_9a\\raw\\1M17.pdb",
+        "sha256": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e",
+        "url": "https://files.rcsb.org/download/1M17.pdb"
+      },
+      "target": "egfr",
+      "unmodeled_numbering_gaps": [
+        "965-976"
+      ],
+      "warnings": [
+        "Protein extract is a coordinate-only, unprotonated structure: NOT docking-ready PDBQT.",
+        "Hydrogens, protonation states, histidine tautomers, charges, and waters require review.",
+        "Unmodeled residues were not rebuilt; examine whether any missing loop borders the pocket.",
+        "A single ligand-bound chain was chosen; other chains and assembly contacts were excluded.",
+        "Suggested box is ligand-centered only; refine and validate using reference-ligand redocking.",
+        "RCSB mutation count does not verify sequence or experimental construct identity.",
+        "Nonblank/non-A protein alternate locations omitted; inspect before docking.",
+        "Protein atoms with zero occupancy retained; manual inspection required.",
+        "Crystallographic waters near reference ligand omitted from protein-only extract."
+      ],
+      "waters_in_chain": 20,
+      "waters_within_4A": 1,
+      "zero_occupancy_protein_atoms": 37,
+      "zero_occupancy_protein_atoms_within_6A": []
+    },
+    {
+      "charge_assigned": false,
+      "co_crystal_ligand": "03P",
+      "co_crystal_ligand_resseq": 9001,
+      "docking_ready": false,
+      "ligand_copies_in_original_asymmetric_unit": [
+        "A:9001",
+        "C:9001"
+      ],
+      "manual_review_required": true,
+      "missing_residues_reported_by_depositors": [
+        "MET 702",
+        "SER 703",
+        "GLY 704",
+        "ALA 705",
+        "ALA 706",
+        "PRO 707",
+        "ASN 708",
+        "GLN 709",
+        "GLU 757",
+        "ASN 758",
+        "THR 759",
+        "SER 760",
+        "ALA 867",
+        "ARG 868",
+        "LEU 869",
+        "LEU 870",
+        "ASP 871",
+        "ILE 872",
+        "ASP 873",
+        "GLU 874",
+        "THR 875",
+        "GLU 876",
+        "TYR 877",
+        "HIS 878",
+        "ALA 879",
+        "ASP 880",
+        "GLY 881",
+        "GLY 882",
+        "LYS 883",
+        "GLU 992",
+        "ASP 993",
+        "LEU 994",
+        "GLY 995",
+        "PRO 996",
+        "ALA 997",
+        "SER 998",
+        "PRO 999",
+        "ASP 1013",
+        "MET 1014",
+        "GLY 1015",
+        "TYR 1023",
+        "LEU 1024",
+        "VAL 1025",
+        "PRO 1026",
+        "GLN 1027",
+        "GLN 1028",
+        "GLY 1029",
+        "ALA 1030",
+        "ALA 1031",
+        "ALA 1032",
+        "SER 1033",
+        "HIS 1034",
+        "HIS 1035",
+        "HIS 1036",
+        "HIS 1037",
+        "HIS 1038",
+        "HIS 1039"
+      ],
+      "other_hetero_atoms_excluded": 0,
+      "output_files": {
+        "box": {
+          "path": "data\\structures\\m5_9a\\extracted\\3RCD_chainA_box_PROPOSAL.txt",
+          "sha256": "aab7b00b9b4356d6d028f8454e4a6ba903238308328b78ef43efe7a18e035b9a"
+        },
+        "ligand": {
+          "path": "data\\structures\\m5_9a\\extracted\\3RCD_chainA_03P_reference.pdb",
+          "sha256": "92d540c4cc68f304c6f7187ceb6297adb27bbdd338fb47d7c48d8bc54aee5217"
+        },
+        "protein": {
+          "path": "data\\structures\\m5_9a\\extracted\\3RCD_chainA_protein_only.pdb",
+          "sha256": "03d9deacb755705a310b95a740336a691164c0c587a5b2fd6763d38de63bb96b"
+        }
+      },
+      "pdb_id": "3RCD",
+      "pocket_protein_heavy_atoms_within_4A": 51,
+      "pocket_residues_within_4A": [
+        "LEU 726",
+        "GLY 727",
+        "VAL 734",
+        "ALA 751",
+        "LYS 753",
+        "SER 783",
+        "ARG 784",
+        "LEU 785",
+        "LEU 796",
+        "THR 798",
+        "GLN 799",
+        "LEU 800",
+        "MET 801",
+        "GLY 804",
+        "LEU 852",
+        "THR 862",
+        "ASP 863",
+        "PHE 864",
+        "PHE 1004"
+      ],
+      "proposed_vina_box_angstrom": {
+        "center_x": 13.0477,
+        "center_y": 1.8101,
+        "center_z": 28.1689,
+        "size_x": 24.0,
+        "size_y": 24.163,
+        "size_z": 24.0
+      },
+      "protein_altloc_atoms_excluded": 0,
+      "protein_atoms_written": 2254,
+      "protein_chain": "A",
+      "protein_residues_observed": 281,
+      "protonated": false,
+      "redocking_validated": false,
+      "reference_ligand_conect_records": 38,
+      "resolution_angstrom": 3.21,
+      "selected_ligand_atoms_written": 38,
+      "selected_ligand_heavy_atoms": 38,
+      "source_raw": {
+        "path": "data\\structures\\m5_9a\\raw\\3RCD.pdb",
+        "sha256": "4c2efb08c0d1719f11c0346bd04393f9251b30ecb4f46db045827daef34f0c12",
+        "url": "https://files.rcsb.org/download/3RCD.pdb"
+      },
+      "target": "her2",
+      "unmodeled_numbering_gaps": [
+        "757-760",
+        "867-883",
+        "992-999",
+        "1013-1015"
+      ],
+      "warnings": [
+        "Protein extract is a coordinate-only, unprotonated structure: NOT docking-ready PDBQT.",
+        "Hydrogens, protonation states, histidine tautomers, charges, and waters require review.",
+        "Unmodeled residues were not rebuilt; examine whether any missing loop borders the pocket.",
+        "A single ligand-bound chain was chosen; other chains and assembly contacts were excluded.",
+        "Suggested box is ligand-centered only; refine and validate using reference-ligand redocking.",
+        "RCSB mutation count does not verify sequence or experimental construct identity."
+      ],
+      "waters_in_chain": 10,
+      "waters_within_4A": 0,
+      "zero_occupancy_protein_atoms": 0,
+      "zero_occupancy_protein_atoms_within_6A": []
+    }
+  ],
+  "safe_to_claim_validated_docking": false,
+  "scope": "EGFR/HER2 experimental chain/ligand coordinate audit only",
+  "status": "M5_9A_CHAIN_EXTRACTION_COMPLETE_NOT_DOCKING_READY"
+}

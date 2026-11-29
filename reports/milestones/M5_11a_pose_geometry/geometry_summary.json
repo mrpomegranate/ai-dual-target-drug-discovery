@@ -1,0 +1,31 @@
+{
+  "status": "GEOMETRY_AUDIT_COMPLETE_MANUAL_REVIEW",
+  "source_analysis_sha256": "952ea272bbf446ca448ac6143a695b2a136020c242916beb11dce480a76b6669",
+  "pose_count": 5146,
+  "job_count": 258,
+  "state_target_count": 86,
+  "pair_count": 258,
+  "parameters": {
+    "contact_A": 4.0,
+    "short_contact_A": 2.0,
+    "hinge_donor_acceptor_A": 3.5,
+    "hinge_DHA_angle_deg": 120.0,
+    "hinge_residues": {
+      "egfr": 769,
+      "her2": 801
+    }
+  },
+  "limitations": [
+    "Geometry only; no experimental pose ground truth.",
+    "Hinge metric tests MET backbone N-H to PDBQT acceptors, not all possible hinge interactions.",
+    "Short heavy contacts are flags, not definitive steric clashes.",
+    "Pairwise RMSD compares top1 poses of identical chemical state and target in fixed receptor frame without alignment.",
+    "No reranking or molecular modifications."
+  ],
+  "output_hashes": {
+    "pose_geometry.csv": "bfa8031e0838a2266d8cf686a72effeb266327e2232af332a54dcbf1da77f343",
+    "seed_pose_rmsd.csv": "202a49a23f2f9952453abe6a7e0de5cf0b5088f87f62a9ac105fcc8a11c01992",
+    "state_target_geometry.csv": "85a2208ccce07d329c754304cceffd86289e025c5733d67a6771da808f84fc60",
+    "top1_geometry.csv": "c59341b413234aea94cb6180a60e5d3aaae5fe5fd1c5e280c920b71e02312c2d"
+  }
+}

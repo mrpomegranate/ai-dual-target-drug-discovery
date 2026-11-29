@@ -1,0 +1,365 @@
+{
+  "architecture": {
+    "batch_size": 128,
+    "beta_max": 0.1,
+    "beta_warmup_epochs": 10,
+    "embedding_dim": 64,
+    "epochs": 40,
+    "grad_clip": 5.0,
+    "hidden_dim": 128,
+    "latent_dim": 32,
+    "learning_rate": 0.001,
+    "max_length": 192,
+    "seed": 714
+  },
+  "checkpoint": "artifacts\\models\\M5_2_similarity_080_SMILES_VAE_fit_only.pt",
+  "checkpoint_sha256": "9e5a698ea04bb936e555c2b99eb6b69a9894ef2161dc7f01c2bdcb79306969b3",
+  "epochs": [
+    {
+      "beta": 0.010000000000000002,
+      "cross_entropy_per_molecule": 144.1934224573527,
+      "epoch": 1,
+      "kl_per_molecule": 34.89264618329947,
+      "loss_per_molecule": 144.54234877749278
+    },
+    {
+      "beta": 0.020000000000000004,
+      "cross_entropy_per_molecule": 94.9617729465243,
+      "epoch": 2,
+      "kl_per_molecule": 27.385306038737525,
+      "loss_per_molecule": 95.50947981704448
+    },
+    {
+      "beta": 0.03,
+      "cross_entropy_per_molecule": 73.2380756663727,
+      "epoch": 3,
+      "kl_per_molecule": 25.38173303439384,
+      "loss_per_molecule": 73.99952762772163
+    },
+    {
+      "beta": 0.04000000000000001,
+      "cross_entropy_per_molecule": 61.63550689902278,
+      "epoch": 4,
+      "kl_per_molecule": 27.987444467233377,
+      "loss_per_molecule": 62.755004518183085
+    },
+    {
+      "beta": 0.05,
+      "cross_entropy_per_molecule": 54.599384082347555,
+      "epoch": 5,
+      "kl_per_molecule": 28.317118259217597,
+      "loss_per_molecule": 56.01523991912432
+    },
+    {
+      "beta": 0.06,
+      "cross_entropy_per_molecule": 49.65003557260114,
+      "epoch": 6,
+      "kl_per_molecule": 28.172619063657443,
+      "loss_per_molecule": 51.34039252458744
+    },
+    {
+      "beta": 0.06999999999999999,
+      "cross_entropy_per_molecule": 46.170749901535416,
+      "epoch": 7,
+      "kl_per_molecule": 27.537739293543254,
+      "loss_per_molecule": 48.098391681165936
+    },
+    {
+      "beta": 0.08000000000000002,
+      "cross_entropy_per_molecule": 43.45033842295465,
+      "epoch": 8,
+      "kl_per_molecule": 26.857008637851123,
+      "loss_per_molecule": 45.59889909887039
+    },
+    {
+      "beta": 0.09000000000000001,
+      "cross_entropy_per_molecule": 41.15084373488765,
+      "epoch": 9,
+      "kl_per_molecule": 26.425747236958394,
+      "loss_per_molecule": 43.52916138515363
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 39.168402150862505,
+      "epoch": 10,
+      "kl_per_molecule": 25.782397846068164,
+      "loss_per_molecule": 41.746641944694886
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 37.39348199006005,
+      "epoch": 11,
+      "kl_per_molecule": 26.513252816227713,
+      "loss_per_molecule": 40.0448070767745
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 35.77673667570909,
+      "epoch": 12,
+      "kl_per_molecule": 27.15952520315569,
+      "loss_per_molecule": 38.49268889472947
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 34.17249387788681,
+      "epoch": 13,
+      "kl_per_molecule": 27.71422611243894,
+      "loss_per_molecule": 36.94391641452079
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 32.68911654862241,
+      "epoch": 14,
+      "kl_per_molecule": 28.563364282999753,
+      "loss_per_molecule": 35.54545312980315
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 31.435885940815346,
+      "epoch": 15,
+      "kl_per_molecule": 29.34778790391567,
+      "loss_per_molecule": 34.3706645855748
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 30.236407754791905,
+      "epoch": 16,
+      "kl_per_molecule": 29.63402309161459,
+      "loss_per_molecule": 33.19980997389429
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 29.111840266046507,
+      "epoch": 17,
+      "kl_per_molecule": 30.18907596566169,
+      "loss_per_molecule": 32.13074785184952
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 28.17116694386312,
+      "epoch": 18,
+      "kl_per_molecule": 30.57394730536814,
+      "loss_per_molecule": 31.228561700099718
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 27.29960287756746,
+      "epoch": 19,
+      "kl_per_molecule": 31.149409383821396,
+      "loss_per_molecule": 30.414543802770222
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 26.463939112482052,
+      "epoch": 20,
+      "kl_per_molecule": 31.47179680968887,
+      "loss_per_molecule": 29.611118732532933
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 25.71113246251434,
+      "epoch": 21,
+      "kl_per_molecule": 32.13781220185322,
+      "loss_per_molecule": 28.924913607723653
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 25.000227744748635,
+      "epoch": 22,
+      "kl_per_molecule": 32.34043600188565,
+      "loss_per_molecule": 28.23427130832782
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 24.35703819992446,
+      "epoch": 23,
+      "kl_per_molecule": 32.74257798295561,
+      "loss_per_molecule": 27.63129585105032
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 23.759464077940372,
+      "epoch": 24,
+      "kl_per_molecule": 33.13704940151573,
+      "loss_per_molecule": 27.07316909687533
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 23.099649123266882,
+      "epoch": 25,
+      "kl_per_molecule": 33.55051993957637,
+      "loss_per_molecule": 26.454701217534218
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 22.54622239975005,
+      "epoch": 26,
+      "kl_per_molecule": 33.784428404297344,
+      "loss_per_molecule": 25.924665240179785
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 21.89268024027233,
+      "epoch": 27,
+      "kl_per_molecule": 33.895827488523985,
+      "loss_per_molecule": 25.282262900969346
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 21.319329770284057,
+      "epoch": 28,
+      "kl_per_molecule": 34.34223229084271,
+      "loss_per_molecule": 24.75355294972601
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 20.834996034911406,
+      "epoch": 29,
+      "kl_per_molecule": 34.80730288866157,
+      "loss_per_molecule": 24.31572627691756
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 20.288748964833207,
+      "epoch": 30,
+      "kl_per_molecule": 34.923045546811736,
+      "loss_per_molecule": 23.781053382741742
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 19.85948449791965,
+      "epoch": 31,
+      "kl_per_molecule": 35.17047426073656,
+      "loss_per_molecule": 23.376531986815
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 19.40883282754792,
+      "epoch": 32,
+      "kl_per_molecule": 35.306683027446844,
+      "loss_per_molecule": 22.939501199703987
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 19.02941796198459,
+      "epoch": 33,
+      "kl_per_molecule": 35.654702713393434,
+      "loss_per_molecule": 22.59488834300563
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 18.5854544634096,
+      "epoch": 34,
+      "kl_per_molecule": 36.062074856748964,
+      "loss_per_molecule": 22.191661998726815
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 18.246747469032567,
+      "epoch": 35,
+      "kl_per_molecule": 35.98411302621442,
+      "loss_per_molecule": 21.845158649817996
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 17.8332696727965,
+      "epoch": 36,
+      "kl_per_molecule": 36.42931072359579,
+      "loss_per_molecule": 21.476200922345473
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 17.47346696249583,
+      "epoch": 37,
+      "kl_per_molecule": 36.42790531297563,
+      "loss_per_molecule": 21.116257372836007
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 17.127382891283382,
+      "epoch": 38,
+      "kl_per_molecule": 36.71381913549383,
+      "loss_per_molecule": 20.79876492110415
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 16.817352950961943,
+      "epoch": 39,
+      "kl_per_molecule": 37.09613888789962,
+      "loss_per_molecule": 20.52696676565452
+    },
+    {
+      "beta": 0.1,
+      "cross_entropy_per_molecule": 16.484065975108667,
+      "epoch": 40,
+      "kl_per_molecule": 37.17642069137485,
+      "loss_per_molecule": 20.20170805742553
+    }
+  ],
+  "m4_predictor_modified": false,
+  "origin": {
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "fit_cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "fit_smiles_sha256": "aaf4ae62ffb30b6b59ca0a976c2a24a697429b9927389ebbcbd1b4d3721275ec",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+    "train_smiles_sha256": "aaf4ae62ffb30b6b59ca0a976c2a24a697429b9927389ebbcbd1b4d3721275ec"
+  },
+  "policy": "M5.2-fit-only-label-free-char-smiles-vae-prior-sampling-v1",
+  "potency_labels_parsed": false,
+  "status": "M5_2_VAE_FIT_ONLY_TRAINED",
+  "training_stats": {
+    "excluded_long_smiles": 0,
+    "fit_structures": 5210,
+    "length_max_fit": 172,
+    "length_max_trained": 172,
+    "smiles_training_sha256": "aaf4ae62ffb30b6b59ca0a976c2a24a697429b9927389ebbcbd1b4d3721275ec",
+    "trained_structures": 5210
+  },
+  "vocab": [
+    "<PAD>",
+    "<BOS>",
+    "<EOS>",
+    "#",
+    "(",
+    ")",
+    "+",
+    "-",
+    "/",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "=",
+    "@",
+    "B",
+    "C",
+    "F",
+    "H",
+    "I",
+    "N",
+    "O",
+    "P",
+    "S",
+    "[",
+    "\\",
+    "]",
+    "c",
+    "e",
+    "l",
+    "n",
+    "o",
+    "r",
+    "s"
+  ],
+  "warnings": [
+    "Character SMILES VAE can emit chemically invalid or unsynthesizable structures.",
+    "Training uses only M4 FIT structures; no potency labels are parsed.",
+    "Training loss does not establish generation quality or biological activity."
+  ]
+}

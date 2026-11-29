@@ -1,0 +1,15 @@
+target,chain,residue,atom,excluded_altloc,excluded_occupancy,excluded_min_ligand_A,within_6A,selected_counterpart_found,selected_altloc,selected_occupancy,selected_min_ligand_A,alternate_displacement_A,excluded_more_occupied_than_selected
+egfr,A,ASP 831,N,B,0.5,4.1498,True,True,A,0.5,4.1461,0.0152,False
+egfr,A,ASP 831,CA,B,0.5,4.3261,True,True,A,0.5,4.2971,0.034,False
+egfr,A,ASP 831,OD1,B,0.5,4.6109,True,True,A,0.5,3.7281,0.9742,False
+egfr,A,ASP 831,CB,B,0.5,4.6225,True,True,A,0.5,4.496,0.1293,False
+egfr,A,ASP 831,CG,B,0.5,5.139,True,True,A,0.5,3.5203,1.9409,False
+egfr,A,CYS 751,SG,B,0.5,5.2669,True,True,A,0.5,6.0171,2.6031,False
+egfr,A,ASP 831,C,B,0.5,5.7034,True,True,A,0.5,5.6845,0.0405,False
+egfr,A,ASP 831,OD2,B,0.5,6.3443,False,True,A,0.5,3.1055,4.3492,False
+egfr,A,ASP 831,O,B,0.5,6.6898,False,True,A,0.5,6.6523,0.113,False
+egfr,A,CYS 751,CB,B,0.5,6.7114,False,True,A,0.5,6.7207,0.291,False
+egfr,A,CYS 751,O,B,0.5,7.8736,False,True,A,0.5,8.0607,0.1958,False
+egfr,A,CYS 751,CA,B,0.5,7.9772,False,True,A,0.5,8.0331,0.1091,False
+egfr,A,CYS 751,C,B,0.5,8.0212,False,True,A,0.5,8.1112,0.0918,False
+egfr,A,CYS 751,N,B,0.5,8.9437,False,True,A,0.5,8.9402,0.0229,False

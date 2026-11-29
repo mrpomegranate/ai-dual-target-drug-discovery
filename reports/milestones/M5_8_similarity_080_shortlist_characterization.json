@@ -1,0 +1,100 @@
+{
+  "experimental_potency_parsed": false,
+  "input_provenance": {
+    "curated_dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "m4_screening_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+    "m5_comparison_sha256": "8f57ca3250bbd595e1fd9531d4024b58c29de57bcc977f799e03d83c77ba73e1",
+    "shortlist_sha256": "ca09df357c680081b4ca47a48712a671714914c69f447f7f1fca36f82eac7d7e"
+  },
+  "limitations": [
+    "RO5, Veber-like and QED are molecular-property heuristics, not exposure or efficacy assays.",
+    "PAINS/Brenk catalogs and custom SMARTS are review flags, not established toxicities.",
+    "Ertl/Schuffenhauer SA score is an approximate synthetic-complexity proxy, not route feasibility.",
+    "ETKDG/MMFF94 characterize isolated ligands; energies are not target binding energies.",
+    "MMFF94 energies are not comparable across distinct molecular compositions.",
+    "Exact curated source novelty differs from PubChem/publication/patent novelty.",
+    "External PubChem identity was not checked in this local stage.",
+    "All IC50 fields here are predictions inherited from M5.6, not observed experimental potency.",
+    "M4 chemical-shift generalization and EGFR interval undercoverage remain unresolved."
+  ],
+  "no_model_training_or_reranking": true,
+  "output_hashes": {
+    "csv": "df4f920343883699650d51a42d17348d2153a5ec5270844def1091a15b150a29",
+    "sdf": "0d80fff6e029fac77bdcb0330674306a236dc80f22bc4f8251437669c4402b15"
+  },
+  "outputs": {
+    "csv": "reports\\milestones\\M5_8_similarity_080_shortlist_characterization_candidate_characterization.csv",
+    "json": "reports\\milestones\\M5_8_similarity_080_shortlist_characterization.json",
+    "sdf": "reports\\milestones\\M5_8_similarity_080_shortlist_characterization_lowest_conformers.sdf"
+  },
+  "parameters": {
+    "MMFF_max_iters": 1000,
+    "MMFF_variant": "MMFF94",
+    "conformer_budget": 8,
+    "geometry": "ETKDGv3",
+    "seed": 714
+  },
+  "rdkit_version": "2026.09.1",
+  "scientific_scope": "local RDKit ligand-only diagnostics, not assays or target docking",
+  "status": "M5_8_STRUCTURAL_CHARACTERIZATION_COMPLETE_NOT_DOCKING",
+  "summary": {
+    "alpha_beta_unsaturated_amide_motif": 9,
+    "brenk_hit": 16,
+    "by_generator": {
+      "brics": {
+        "brenk_hit": 5,
+        "conformer_mmff_converged": 5,
+        "median_qed": 0.4571,
+        "median_sa_score": 3.8032,
+        "n": 5,
+        "pains_hit": 0,
+        "ro5_any": 0
+      },
+      "dual20": {
+        "brenk_hit": 5,
+        "conformer_mmff_converged": 5,
+        "median_qed": 0.3057,
+        "median_sa_score": 2.681,
+        "n": 5,
+        "pains_hit": 0,
+        "ro5_any": 5
+      },
+      "dual300": {
+        "brenk_hit": 3,
+        "conformer_mmff_converged": 5,
+        "median_qed": 0.2488,
+        "median_sa_score": 2.7196,
+        "n": 5,
+        "pains_hit": 0,
+        "ro5_any": 4
+      },
+      "vae300": {
+        "brenk_hit": 3,
+        "conformer_mmff_converged": 5,
+        "median_qed": 0.3288,
+        "median_sa_score": 2.5958,
+        "n": 5,
+        "pains_hit": 0,
+        "ro5_any": 4
+      }
+    },
+    "candidates": 20,
+    "curated_exact_matches": 0,
+    "curated_exact_novelty_verified": true,
+    "generator_counts": {
+      "brics": 5,
+      "dual20": 5,
+      "dual300": 5,
+      "vae300": 5
+    },
+    "lipinski_ro5_any": 13,
+    "median_qed": 0.3464,
+    "median_sa_score": 2.7496,
+    "mmff_converged_ligands": 20,
+    "n_o_acyl_motif": 5,
+    "pains_hit": 0,
+    "pubchem_identity_checked": false,
+    "sa_score_available": true,
+    "veber_like_flag": 4
+  }
+}

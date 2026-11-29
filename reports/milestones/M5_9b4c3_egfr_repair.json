@@ -1,0 +1,598 @@
+{
+  "status": "LOCAL_REPAIR_BUILT_MANUAL_REVIEW_REQUIRED_NOT_DOCKING_READY",
+  "seed": 714,
+  "platform": "CPU",
+  "source_sha256": {
+    "egfr_a": "046b076a9cc7f0ca1f2a3cfaa1322b3bc4fff94b552523baadea3030e09dd0db",
+    "egfr_b": "f038cd45b004ddf0f49ce219122eb9347e6f79e460a90a956db37c02b9a17913"
+  },
+  "excluded_residue": 725,
+  "modeled_atoms_per_variant": 28,
+  "artificial_breaks": [
+    [
+      724,
+      726
+    ],
+    [
+      964,
+      977
+    ]
+  ],
+  "protonation_performed": false,
+  "docking_performed": false,
+  "manual_review_required": true,
+  "receptors": {
+    "egfr_a": {
+      "path": "data\\structures\\m5_9b4c3\\egfr_a_repaired.pdb",
+      "sha256": "221bdd9364ca1eade51ef85b8a588e74ff1171ed90444c894d2bdf8969a8a2be",
+      "modeled_atoms": [
+        {
+          "residue": 730,
+          "atom": "CD",
+          "xyz_A": [
+            42.48841812646256,
+            7.954145932778988,
+            41.18904844332637
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 730,
+          "atom": "CE",
+          "xyz_A": [
+            43.67622818407017,
+            8.844379897427507,
+            40.83715131840938
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 730,
+          "atom": "CG",
+          "xyz_A": [
+            42.93208109532388,
+            6.522822095207368,
+            41.48106109773572
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 730,
+          "atom": "NZ",
+          "xyz_A": [
+            44.07844085378486,
+            9.68516478166534,
+            41.981037349063385
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "CB",
+          "xyz_A": [
+            2.0135033018463573,
+            9.104986695363532,
+            69.88375136668088
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "CD",
+          "xyz_A": [
+            1.8505905657886395,
+            7.3093637079889175,
+            71.76067863426165
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "CG",
+          "xyz_A": [
+            1.252141374348104,
+            7.907222882296464,
+            70.47313579145002
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "OE1",
+          "xyz_A": [
+            2.6242575378589237,
+            6.32127999877749,
+            71.65530306688682
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "OE2",
+          "xyz_A": [
+            1.603403914885677,
+            7.857935422513904,
+            72.86267246901097
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CB",
+          "xyz_A": [
+            -0.7349321731958429,
+            6.945528204953649,
+            65.70401676242855
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CD",
+          "xyz_A": [
+            0.5178927854459107,
+            5.74966066593791,
+            63.80241955208395
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CG",
+          "xyz_A": [
+            -0.8209594706728905,
+            6.09617750121601,
+            64.41069356761629
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CZ",
+          "xyz_A": [
+            0.04313118902522456,
+            4.006972302430916,
+            62.04800644621507
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "NE",
+          "xyz_A": [
+            0.5074157661020016,
+            5.185425912001419,
+            62.437299370223556
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "NH1",
+          "xyz_A": [
+            -0.5916167947295461,
+            3.1919264844834023,
+            62.856378633494614
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "NH2",
+          "xyz_A": [
+            0.21453117318870343,
+            3.6033853131529043,
+            60.801735101653584
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "CB",
+          "xyz_A": [
+            -4.1247057662303375,
+            11.394635783561213,
+            65.2270873337151
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "CE",
+          "xyz_A": [
+            -5.380540421583602,
+            13.146424410543583,
+            67.66840034600675
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "CG",
+          "xyz_A": [
+            -3.3212917381014764,
+            12.536683225401813,
+            65.84027337543374
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "SD",
+          "xyz_A": [
+            -4.318620156537195,
+            13.93258909411701,
+            66.42797765165805
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "CB",
+          "xyz_A": [
+            -9.27644382456959,
+            9.028126080005519,
+            57.696163913618534
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "CE",
+          "xyz_A": [
+            -6.445477294569432,
+            10.403211551826585,
+            58.40593072941745
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "CG",
+          "xyz_A": [
+            -8.048093598899412,
+            8.157225756205538,
+            57.81822062694858
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "SD",
+          "xyz_A": [
+            -6.52157148255104,
+            8.979005162609733,
+            57.28676382865369
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CB",
+          "xyz_A": [
+            -35.30654663164308,
+            12.13211722017184,
+            66.85262759316109
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CD1",
+          "xyz_A": [
+            -36.0499384565095,
+            9.89640329412618,
+            65.8255303559198
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CG1",
+          "xyz_A": [
+            -35.57831970894455,
+            10.629262064620878,
+            67.08334759275475
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CG2",
+          "xyz_A": [
+            -36.63428656731894,
+            12.900746373786196,
+            66.74647231449674
+          ],
+          "provenance": "computationally modeled"
+        }
+      ]
+    },
+    "egfr_b": {
+      "path": "data\\structures\\m5_9b4c3\\egfr_b_repaired.pdb",
+      "sha256": "157a745d61f6bbc1bc8ea9765d1c55a319b874958631332fbd9e6e68f824bb79",
+      "modeled_atoms": [
+        {
+          "residue": 730,
+          "atom": "CD",
+          "xyz_A": [
+            42.48841821104616,
+            7.9541459192139925,
+            41.18904835402384
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 730,
+          "atom": "CE",
+          "xyz_A": [
+            43.67622824762157,
+            8.844379894935232,
+            40.83715125513702
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 730,
+          "atom": "CG",
+          "xyz_A": [
+            42.93208117607027,
+            6.522822074472268,
+            41.481061017588445
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 730,
+          "atom": "NZ",
+          "xyz_A": [
+            44.07844093188884,
+            9.685164782957635,
+            41.981037283058306
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "CB",
+          "xyz_A": [
+            2.013503318753121,
+            9.104986686754971,
+            69.88375136092968
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "CD",
+          "xyz_A": [
+            1.8505905664779843,
+            7.309363701956993,
+            71.76067863099458
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "CG",
+          "xyz_A": [
+            1.2521413824346508,
+            7.907222881306914,
+            70.4731357880006
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "OE1",
+          "xyz_A": [
+            2.624257546516957,
+            6.321279999150792,
+            71.65530306200998
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 961,
+          "atom": "OE2",
+          "xyz_A": [
+            1.6034039215699658,
+            7.857935422702833,
+            72.86267246535155
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CB",
+          "xyz_A": [
+            -0.7349321682307479,
+            6.945528205496664,
+            65.70401676042906
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CD",
+          "xyz_A": [
+            0.5178927892163675,
+            5.749660667890809,
+            63.80241954751441
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CG",
+          "xyz_A": [
+            -0.8209594626571612,
+            6.096177499158101,
+            64.41069356667788
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "CZ",
+          "xyz_A": [
+            0.04313120263255077,
+            4.006972299922303,
+            62.04800644620801
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "NE",
+          "xyz_A": [
+            0.5074157857385365,
+            5.185425908195781,
+            62.437299369538664
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "NH1",
+          "xyz_A": [
+            -0.5916167857903277,
+            3.1919264827719616,
+            62.85637863301359
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 962,
+          "atom": "NH2",
+          "xyz_A": [
+            0.21453117971304525,
+            3.603385314744792,
+            60.80173509634123
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "CB",
+          "xyz_A": [
+            -4.1247057629186825,
+            11.394635785049399,
+            65.22708733234153
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "CE",
+          "xyz_A": [
+            -5.3805404193970645,
+            13.146424409700794,
+            67.66840034517186
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "CG",
+          "xyz_A": [
+            -3.321291735141198,
+            12.536683223450417,
+            65.84027337440519
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 963,
+          "atom": "SD",
+          "xyz_A": [
+            -4.318620154601351,
+            13.932589092791378,
+            66.42797765155231
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "CB",
+          "xyz_A": [
+            -9.276443814644207,
+            9.028126081559272,
+            57.696163910932874
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "CE",
+          "xyz_A": [
+            -6.445477291778503,
+            10.403211550654053,
+            58.40593072914233
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "CG",
+          "xyz_A": [
+            -8.048093596795203,
+            8.157225755606419,
+            57.81822062698686
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 978,
+          "atom": "SD",
+          "xyz_A": [
+            -6.521571479259834,
+            8.979005162152431,
+            57.28676382899306
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CB",
+          "xyz_A": [
+            -35.30654663156989,
+            12.132117220190734,
+            66.85262758825344
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CD1",
+          "xyz_A": [
+            -36.049938459030734,
+            9.896403294848666,
+            65.82553035640603
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CG1",
+          "xyz_A": [
+            -35.57831970532292,
+            10.629262064282791,
+            67.08334759196033
+          ],
+          "provenance": "computationally modeled"
+        },
+        {
+          "residue": 994,
+          "atom": "CG2",
+          "xyz_A": [
+            -36.634286566993715,
+            12.900746372790024,
+            66.74647231362324
+          ],
+          "provenance": "computationally modeled"
+        }
+      ]
+    }
+  }
+}

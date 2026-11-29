@@ -1,0 +1,127 @@
+{
+  "alternate_residues": [
+    "ASP 831",
+    "CYS 751"
+  ],
+  "candidate_scoring_performed": false,
+  "charges_assigned": false,
+  "complete_a_b_atom_pairs": 14,
+  "docking_performed": false,
+  "near_pocket_excluded_atoms_reviewed": 7,
+  "next_gate": "Review A/B variant and select protonation/preparation protocol; then redock references",
+  "original_A_unchanged": true,
+  "output_pdb": "data\\structures\\m5_9b3\\1M17_chainA_altB_coordinate_only.pdb",
+  "output_pdb_sha256": "f038cd45b004ddf0f49ce219122eb9347e6f79e460a90a956db37c02b9a17913",
+  "pdbqt_prepared": false,
+  "protonation_or_other_issues_resolved": false,
+  "protonation_performed": false,
+  "source": {
+    "m59a_report_sha256": "b4e17841b2b3c9c8d455bb1867fa1cb2e81dcfbd638c94714d2fd946edfb18e2",
+    "m59b2_csv_sha256": "3e28d8104f2d4b32ac6ecfe2f47a273c166059ddc05487f8fb7605e6aba66576",
+    "m59b2_report_sha256": "08dffb286c84eb7b12d012c56f12b9a20e42ebae873e69739125a1cb093e5b26",
+    "m59b_report_sha256": "05428c58bf68cc9ed2d5290652381c525273942a05b96357534d0986ba32bc91",
+    "original_A_extract_sha256": "046b076a9cc7f0ca1f2a3cfaa1322b3bc4fff94b552523baadea3030e09dd0db",
+    "raw_1m17_sha256": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e"
+  },
+  "status": "M5_9B3_EGFR_ALT_B_COORDINATE_VARIANT_SAVED_NOT_DOCKING_READY",
+  "swapped_atoms": [
+    {
+      "a_occupancy": 0.5,
+      "atom": "N",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.0229,
+      "residue": "CYS 751"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "CA",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.1091,
+      "residue": "CYS 751"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "C",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.0918,
+      "residue": "CYS 751"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "O",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.1958,
+      "residue": "CYS 751"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "CB",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.291,
+      "residue": "CYS 751"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "SG",
+      "b_occupancy": 0.5,
+      "displacement_A": 2.6031,
+      "residue": "CYS 751"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "N",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.0152,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "CA",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.034,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "C",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.0405,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "O",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.113,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "CB",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.1293,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "CG",
+      "b_occupancy": 0.5,
+      "displacement_A": 1.9409,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "OD1",
+      "b_occupancy": 0.5,
+      "displacement_A": 0.9742,
+      "residue": "ASP 831"
+    },
+    {
+      "a_occupancy": 0.5,
+      "atom": "OD2",
+      "b_occupancy": 0.5,
+      "displacement_A": 4.3492,
+      "residue": "ASP 831"
+    }
+  ]
+}

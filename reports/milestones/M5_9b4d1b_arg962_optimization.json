@@ -1,0 +1,70 @@
+{
+  "status": "TORSION_OPTIMIZED_NOT_DOCKING_READY",
+  "method": "Geometric side-chain torsion optimization",
+  "residue": 962,
+  "receptors": {
+    "egfr_a": {
+      "source": "data\\structures\\m5_9b4c3\\egfr_a_repaired.pdb",
+      "source_sha256": "221bdd9364ca1eade51ef85b8a588e74ff1171ed90444c894d2bdf8969a8a2be",
+      "seed": 714,
+      "objective_before": 97.62625936784988,
+      "objective_after": 0.022853678900662647,
+      "optimizer_converged": true,
+      "torsion_adjustments_degrees": [
+        18.47482217455079,
+        14.880499026790364,
+        -13.688604188135335,
+        -0.00023237020060302348
+      ],
+      "minimum_distance_before_A": 1.9171796994543822,
+      "minimum_distance_after_A": 2.800030178408797,
+      "contacts_below_2_5_A_before": 2,
+      "contacts_below_2_5_A_after": 0,
+      "minimum_internal_distance_after_A": 2.944136206088298,
+      "maximum_bond_length_change_A": 0.0007707212527237051,
+      "modified_atoms": [
+        "CG",
+        "CD",
+        "NE",
+        "CZ",
+        "NH1",
+        "NH2"
+      ],
+      "output": "data\\structures\\m5_9b4d1b\\egfr_a_optimized.pdb",
+      "output_sha256": "95e9c10e641239c63bab09c9c594768cb53a574aff587744b582cefbed30f266"
+    },
+    "egfr_b": {
+      "source": "data\\structures\\m5_9b4c3\\egfr_b_repaired.pdb",
+      "source_sha256": "157a745d61f6bbc1bc8ea9765d1c55a319b874958631332fbd9e6e68f824bb79",
+      "seed": 714,
+      "objective_before": 97.62625936784988,
+      "objective_after": 0.022853678900662647,
+      "optimizer_converged": true,
+      "torsion_adjustments_degrees": [
+        18.47482217455079,
+        14.880499026790364,
+        -13.688604188135335,
+        -0.00023237020060302348
+      ],
+      "minimum_distance_before_A": 1.9171796994543822,
+      "minimum_distance_after_A": 2.800030178408797,
+      "contacts_below_2_5_A_before": 2,
+      "contacts_below_2_5_A_after": 0,
+      "minimum_internal_distance_after_A": 2.944136206088298,
+      "maximum_bond_length_change_A": 0.0007707212527237051,
+      "modified_atoms": [
+        "CG",
+        "CD",
+        "NE",
+        "CZ",
+        "NH1",
+        "NH2"
+      ],
+      "output": "data\\structures\\m5_9b4d1b\\egfr_b_optimized.pdb",
+      "output_sha256": "1ef71a69790bb6d57aed7fd3285fc2139e5a436260320a19e5dfbedf0ca5e26c"
+    }
+  },
+  "protonation_performed": false,
+  "docking_performed": false,
+  "manual_review_required": true
+}

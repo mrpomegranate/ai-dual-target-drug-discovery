@@ -1,0 +1,101 @@
+{
+  "status": "RECEPTORS_SELECTED_CANDIDATE_PREFLIGHT_PENDING",
+  "reference_evidence": {
+    "sensitivity_summary_sha256": "de61d68febe540921785f18c07eab29631b4300e3511b3e08a2dd3d3f74382ce",
+    "extension_sha256": "390ad241d004da5b304fd38868b593c1220a4e61606ff35dcaa3919f5c6f1434",
+    "baseline_protocol_sha256": "3af2baa7c70893783285f9cb18733649ca84480521366c719daac8ee69c29655",
+    "aggregate": [
+      {
+        "receptor": "egfr_a",
+        "n_seeds": 3,
+        "top1_successes": 2,
+        "native_like_successes": 3,
+        "top1_rmsd_mean": 3.574408448463746,
+        "top1_rmsd_sample_sd": 3.797363293920685,
+        "best_rmsd_mean": 1.2818762958106573,
+        "best_rmsd_sample_sd": 0.14242003895538613,
+        "top_score_mean": -7.376333333333333,
+        "top_score_sample_sd": 0.036115555282084946
+      },
+      {
+        "receptor": "egfr_b",
+        "n_seeds": 3,
+        "top1_successes": 0,
+        "native_like_successes": 3,
+        "top1_rmsd_mean": 6.554525722117332,
+        "top1_rmsd_sample_sd": 3.1092044679242807,
+        "best_rmsd_mean": 1.3824292788839274,
+        "best_rmsd_sample_sd": 0.10098217092110207,
+        "top_score_mean": -7.229666666666667,
+        "top_score_sample_sd": 0.01778576209593884
+      },
+      {
+        "receptor": "her2",
+        "n_seeds": 3,
+        "top1_successes": 3,
+        "native_like_successes": 3,
+        "top1_rmsd_mean": 1.983454223769025,
+        "top1_rmsd_sample_sd": 0.013767339431062477,
+        "best_rmsd_mean": 1.7484213213648665,
+        "best_rmsd_sample_sd": 0.40956879862959517,
+        "top_score_mean": -9.899000000000001,
+        "top_score_sample_sd": 0.051097945164165263
+      }
+    ]
+  },
+  "selected_receptors": {
+    "egfr": {
+      "receptor": "egfr_a",
+      "path": "data\\structures\\m5_9b4e\\egfr_a_receptor.pdbqt",
+      "sha256": "4eb04ed2342562933abd95121b59a83944f6e3a7140d4d0fa83466596a126af9",
+      "box": {
+        "center_x": 22.0137,
+        "center_y": 0.2528,
+        "center_z": 52.794,
+        "size_x": 27.709,
+        "size_y": 24.0,
+        "size_z": 24.0
+      }
+    },
+    "her2": {
+      "receptor": "her2",
+      "path": "data\\structures\\m5_9b4e\\her2_receptor.pdbqt",
+      "sha256": "b79e9d3c2b71262184430307babe1e9880a78ed4b77641dde0f1e60dae8559c1",
+      "box": {
+        "center_x": 13.0477,
+        "center_y": 1.8101,
+        "center_z": 28.1689,
+        "size_x": 24.0,
+        "size_y": 24.163,
+        "size_z": 24.0
+      }
+    }
+  },
+  "excluded_from_primary_screen": {
+    "egfr_b": "0/3 top1 recovery; retain for optional sensitivity"
+  },
+  "candidate_policy_proposed": {
+    "seeds": [
+      714,
+      42,
+      2026
+    ],
+    "other_settings": {
+      "scoring": "vina",
+      "cpu": 8,
+      "exhaustiveness": 32,
+      "num_modes": 20,
+      "energy_range": 5
+    },
+    "summary": "Median top-ranked Vina score per molecule and target; report all three scores and range",
+    "no_experimental_rmsd_for_novel_candidates": true,
+    "no_cross_target_affinity_claim": true
+  },
+  "limitations": [
+    "EGFR A top1 recovery 2/3, HER2 near 2 A threshold in all runs",
+    "Single cognate ligand per target; three seeds only",
+    "Rigid dry receptors; protonation and boundary assumptions",
+    "Selection is conditional exploratory screening, not prospective validation"
+  ],
+  "candidate_docking_authorized": false
+}

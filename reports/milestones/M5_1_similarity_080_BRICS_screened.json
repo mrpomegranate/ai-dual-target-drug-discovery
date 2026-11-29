@@ -1,0 +1,93 @@
+{
+  "any_experimental_potency_parsed": false,
+  "any_model_training_recalibration_or_threshold_selection": false,
+  "candidate_count": 1000,
+  "candidate_generator": "BRICS_not_VAE",
+  "ensemble_weights": {
+    "gine": 0.1,
+    "rf": 0.9
+  },
+  "frozen_pat_utility_cutoff": -1.3333364463775563,
+  "limitations": [
+    "Generated molecules have no measured EGFR/HER2 potency; predictions are hypotheses.",
+    "M4 EGFR nominal 90% intervals covered only 84.6% in exploratory validation.",
+    "Conformal lower bounds/intervals have no guaranteed coverage on generated structures.",
+    "RF tree spread is a heuristic proxy, not certified predictive uncertainty.",
+    "M4 PAT did not improve Precision@10/20/40 or group diversity@20 in validation.",
+    "M5.0 novelty means absent from the 10,866 curated molecules, not globally novel.",
+    "Similarity bands and SMARTS flags are descriptive, not AD/toxicity verdicts.",
+    "High predicted utility does not establish synthesizability, binding or efficacy.",
+    "Ranking is NOT a chemically diverse top-20 selection; do that separately."
+  ],
+  "model": "M4.11_RF90_GINE10_unchanged",
+  "non_fit_potency_parsed": false,
+  "outputs": {
+    "json": "reports\\milestones\\M5_1_similarity_080_BRICS_screened.json",
+    "scored": "reports\\milestones\\M5_1_similarity_080_BRICS_screened_scored_candidates.csv"
+  },
+  "policy": "M5.1-unmodified-M4.11-inference-only-BRICS-screen-v1",
+  "provenance": {
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "fit_cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "m4_calibration_sha256": "0c7b51c9747a52eb22ff91e30cb03ac0709427ac076074e2304a47183c604328",
+    "m4_screening_freeze_sha256": "1bb07ecd30bc3f9ba7ac9239e7a46dd8fe26480a0548d7c64fd326bd55c5744a",
+    "m4_threshold_sha256": "eb3640b629ee0cffc21942eeefb9467f7a0f35d096e55ae9e53bb067399891a7",
+    "m5_candidate_csv_sha256": "e3e8765fcd16c54385fc59a7ae4d11ec8ba54f0a85417a43905d4bdb02e0e0f7",
+    "m5_generation_report_sha256": "06fffadd78f6e7d32a94683e8276b8bc9b69ee0e818a86608c39e13b60dcf90c",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "model_sha256": {
+      "gine": "1b080a02ac3f7f8a57a58291ed2b5cdf689397327079307b82a49aa1d5124369",
+      "rf_egfr": "66b59d1661bf45197461ddd8994b886ef82671a4d5ea91edfb7e626482e49455",
+      "rf_her2": "d36e157cbb2513a6900d99176e44d5ebd6c6a57157dec1ec8406a364679100d6"
+    },
+    "rdkit_version": "2026.09.1"
+  },
+  "scored_csv_sha256": "767446512be4abbdfea35112f9d82a27b7e3f66212e074d00be08aa1c8dd5a2c",
+  "similarity_bands_descriptive_only": {
+    "high": ">=0.8",
+    "low": "<0.6",
+    "moderate": "[0.6,0.8)"
+  },
+  "status": "M5_1_BRICS_INFERENCE_ONLY_SCREEN_COMPLETE",
+  "structural_review_rules": {
+    "aldehyde": "[CX3H1](=O)[#6]",
+    "alkyl_halide": "[CX4]-[F,Cl,Br,I]",
+    "epoxide": "[C;r3]1[O;r3][C;r3]1",
+    "nitro": "[N+](=O)[O-]",
+    "peroxide": "[O;X2]-[O;X2]"
+  },
+  "summary": {
+    "any_chemical_review_flags": 41,
+    "chemical_review_flag_types": {
+      "alkyl_halide": 41
+    },
+    "egfr_ensemble_pIC50": {
+      "max": 7.0931479526227355,
+      "median": 6.134021276456384,
+      "min": 5.294134778370812
+    },
+    "flagged_at_frozen_cutoff": 53,
+    "her2_ensemble_pIC50": {
+      "max": 6.549537244222568,
+      "median": 5.9112536973107,
+      "min": 5.158237014367567
+    },
+    "max_tanimoto_to_fit": {
+      "max": 0.4125,
+      "median": 0.252336,
+      "min": 0.15625
+    },
+    "pat_utility": {
+      "max": -1.04635303348934,
+      "median": -1.8483552617435426,
+      "min": -2.538363607804116
+    },
+    "scored": 1000,
+    "similarity_bands": {
+      "low_similarity_to_fit": 1000
+    },
+    "stereochemistry_review_needed": 102
+  },
+  "top_ranked_candidate_id": "BRICS1-a2a74940a0b374ff2d7d4820",
+  "utility_formula": "min(egfr_ensemble_pred - egfr_q95*max(egfr_RF_tree_sd,0.1), her2_ensemble_pred - her2_q95*max(her2_RF_tree_sd,0.1)) - 6"
+}

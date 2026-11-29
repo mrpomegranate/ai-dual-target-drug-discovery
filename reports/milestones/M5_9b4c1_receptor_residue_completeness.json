@@ -1,0 +1,48 @@
+{
+  "status": "M5_9B4C1_AUDITED_NOT_DOCKING_READY",
+  "gemmi": "0.7.5",
+  "source_sha256": {
+    "data\\structures\\m5_9a\\extracted\\1M17_chainA_protein_only.pdb": "046b076a9cc7f0ca1f2a3cfaa1322b3bc4fff94b552523baadea3030e09dd0db",
+    "data\\structures\\m5_9a\\extracted\\1M17_chainA_AQ4_reference.pdb": "9e4314ce3696dc68e49b42d163c916c7c7796d6d74bf847bee3605e95395f2b3",
+    "data\\structures\\m5_9b3\\1M17_chainA_altB_coordinate_only.pdb": "f038cd45b004ddf0f49ce219122eb9347e6f79e460a90a956db37c02b9a17913",
+    "data\\structures\\m5_9a\\extracted\\3RCD_chainA_protein_only.pdb": "03d9deacb755705a310b95a740336a691164c0c587a5b2fd6763d38de63bb96b",
+    "data\\structures\\m5_9a\\extracted\\3RCD_chainA_03P_reference.pdb": "92d540c4cc68f304c6f7187ceb6297adb27bbdd338fb47d7c48d8bc54aee5217"
+  },
+  "receptors": {
+    "egfr_a": {
+      "residues": 312,
+      "incomplete_residues": 0,
+      "unsupported_residues": 7,
+      "nonstandard_residues": 0,
+      "zero_occupancy_atoms": 37,
+      "nonunit_occupancy_atoms": 51,
+      "chain_flags": 3
+    },
+    "egfr_b": {
+      "residues": 312,
+      "incomplete_residues": 0,
+      "unsupported_residues": 7,
+      "nonstandard_residues": 0,
+      "zero_occupancy_atoms": 37,
+      "nonunit_occupancy_atoms": 51,
+      "chain_flags": 3
+    },
+    "her2": {
+      "residues": 281,
+      "incomplete_residues": 0,
+      "unsupported_residues": 0,
+      "nonstandard_residues": 0,
+      "zero_occupancy_atoms": 0,
+      "nonunit_occupancy_atoms": 8,
+      "chain_flags": 4
+    }
+  },
+  "coordinates_modified": false,
+  "protonation_performed": false,
+  "docking_performed": false,
+  "manual_review_required": true,
+  "peptide_distance_flag_range_A": [
+    1.1,
+    1.8
+  ]
+}

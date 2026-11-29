@@ -1,0 +1,200 @@
+{
+  "evidence_status": {
+    "frozen_M4_or_M5_shortlist_modified": false,
+    "potency_labels_parsed": false,
+    "ready_for_candidate_docking": false,
+    "receptor_preparation_performed": false,
+    "redocking_performed": false
+  },
+  "preparation_policy_proposal": {
+    "docking": "not yet performed; heavy-atom symmetry-aware pose RMSD <=2.0A proposed validation gate",
+    "missing_loop": "inspect flanking residues; do not automatically fill unmodeled loops",
+    "receptor_chains": "EGFR 1M17 A and HER2 3RCD A only",
+    "reference_ligand": "preserve crystallographic heavy-atom coordinates and bond-order mapping",
+    "target": "validate source-pocket integrity then prepare with explicit protonation policy",
+    "vina_box": "use frozen M5.9a ligand-centered proposed box, then validate by redocking",
+    "water": "omit for initial dry-pocket baseline; record EGFR nearby water for sensitivity analysis",
+    "zero_occupancy": "never silently use unsupported atoms in final receptor; document handling"
+  },
+  "receptors": [
+    {
+      "alternate_location_atoms_excluded": 14,
+      "depositor_missing_segments": [
+        {
+          "after_ligand_min_A": 29.55605220593576,
+          "after_residue": 672,
+          "before_ligand_min_A": null,
+          "before_residue": 665,
+          "both_flanks_observed": false,
+          "count": 6,
+          "first": 666,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 671
+        },
+        {
+          "after_ligand_min_A": 27.335024602147335,
+          "after_residue": 977,
+          "before_ligand_min_A": 22.18063040132088,
+          "before_residue": 964,
+          "both_flanks_observed": true,
+          "count": 12,
+          "first": 965,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 976
+        },
+        {
+          "after_ligand_min_A": null,
+          "after_residue": 999,
+          "before_ligand_min_A": 51.5417551505573,
+          "before_residue": 995,
+          "both_flanks_observed": false,
+          "count": 3,
+          "first": 996,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 998
+        }
+      ],
+      "docking_ready": false,
+      "excluded_alternate_atoms_within_6A": 7,
+      "ligand_heavy_atoms": 29,
+      "manual_review_required": true,
+      "minimum_ligand_protein_heavy_distance_A": 2.699139677749187,
+      "missing_pocket_residue_backbone": [],
+      "missing_segment_count": 3,
+      "missing_segments_near_ligand_by_flank": 0,
+      "pdb_id": "1M17",
+      "protein_chain": "A",
+      "protonated": false,
+      "redocking_validated": false,
+      "reference_ligand": "AQ4",
+      "target": "egfr",
+      "water_within_4A_by_m59a": 1,
+      "zero_occupancy_atoms_within_6A": 0,
+      "zero_occupancy_protein_atoms_total": 37
+    },
+    {
+      "alternate_location_atoms_excluded": 0,
+      "depositor_missing_segments": [
+        {
+          "after_ligand_min_A": 15.931434524235412,
+          "after_residue": 710,
+          "before_ligand_min_A": null,
+          "before_residue": 701,
+          "both_flanks_observed": false,
+          "count": 8,
+          "first": 702,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 709
+        },
+        {
+          "after_ligand_min_A": 18.295171193514424,
+          "after_residue": 761,
+          "before_ligand_min_A": 10.977727178245962,
+          "before_residue": 756,
+          "both_flanks_observed": true,
+          "count": 4,
+          "first": 757,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 760
+        },
+        {
+          "after_ligand_min_A": 14.00557181981514,
+          "after_residue": 884,
+          "before_ligand_min_A": 8.077954567834608,
+          "before_residue": 866,
+          "both_flanks_observed": true,
+          "count": 17,
+          "first": 867,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 883
+        },
+        {
+          "after_ligand_min_A": 14.799002398810536,
+          "after_residue": 1000,
+          "before_ligand_min_A": 29.35191765455879,
+          "before_residue": 991,
+          "both_flanks_observed": true,
+          "count": 8,
+          "first": 992,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 999
+        },
+        {
+          "after_ligand_min_A": 10.374881300525805,
+          "after_residue": 1016,
+          "before_ligand_min_A": 10.525778783539012,
+          "before_residue": 1012,
+          "both_flanks_observed": true,
+          "count": 3,
+          "first": 1013,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 1015
+        },
+        {
+          "after_ligand_min_A": null,
+          "after_residue": 1040,
+          "before_ligand_min_A": 12.57778919365403,
+          "before_residue": 1022,
+          "both_flanks_observed": false,
+          "count": 17,
+          "first": 1023,
+          "flanking_residue_within_8A": false,
+          "interpretation": "unmodeled_segment_no_near_flank_observed",
+          "last": 1039
+        }
+      ],
+      "docking_ready": false,
+      "excluded_alternate_atoms_within_6A": 0,
+      "ligand_heavy_atoms": 38,
+      "manual_review_required": true,
+      "minimum_ligand_protein_heavy_distance_A": 2.69128630955534,
+      "missing_pocket_residue_backbone": [],
+      "missing_segment_count": 6,
+      "missing_segments_near_ligand_by_flank": 0,
+      "pdb_id": "3RCD",
+      "protein_chain": "A",
+      "protonated": false,
+      "redocking_validated": false,
+      "reference_ligand": "03P",
+      "target": "her2",
+      "water_within_4A_by_m59a": 0,
+      "zero_occupancy_atoms_within_6A": 0,
+      "zero_occupancy_protein_atoms_total": 0
+    }
+  ],
+  "software_inventory": {
+    "executables_on_path": {
+      "mk_export.py": null,
+      "mk_prepare_ligand.py": null,
+      "mk_prepare_receptor.py": null,
+      "obabel": null,
+      "reduce2": null,
+      "reduce2.py": null,
+      "vina": null
+    },
+    "note": "Availability is not validated receptor preparation; versions and output quality must be checked.",
+    "python_packages_importable": {
+      "meeko": false,
+      "openmm": false,
+      "pdbfixer": false,
+      "rdkit": true,
+      "vina": false
+    }
+  },
+  "source": {
+    "m59a_report_sha256": "b4e17841b2b3c9c8d455bb1867fa1cb2e81dcfbd638c94714d2fd946edfb18e2",
+    "raw_pdb_sha256": {
+      "egfr": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e",
+      "her2": "4c2efb08c0d1719f11c0346bd04393f9251b30ecb4f46db045827daef34f0c12"
+    }
+  },
+  "status": "M5_9B_POCKET_READINESS_AUDITED_REDOCKING_NOT_STARTED"
+}

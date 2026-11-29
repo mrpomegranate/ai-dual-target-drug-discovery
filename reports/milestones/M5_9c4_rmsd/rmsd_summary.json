@@ -1,0 +1,90 @@
+{
+  "status": "REFERENCE_RMSD_EVALUATED_MANUAL_REVIEW_REQUIRED",
+  "protocol_sha256": "3af2baa7c70893783285f9cb18733649ca84480521366c719daac8ee69c29655",
+  "execution_summary_sha256": "da4a9eb885e2059f130fb5a1657f636ea4d596f0089dbd44a21c425b929b57a5",
+  "rdkit_version": "2026.09.1",
+  "threshold_angstrom": 2.0,
+  "alignment": false,
+  "symmetry_aware": true,
+  "candidate_docking_authorized": false,
+  "results": [
+    {
+      "job": "egfr_a",
+      "heavy_atoms": 29,
+      "symmetry_mappings": 1,
+      "pose_count": 20,
+      "top_ranked": {
+        "job": "egfr_a",
+        "rank": 1,
+        "vina_score_kcal_mol": -7.342,
+        "experimental_rmsd_angstrom": 1.34140285547991,
+        "within_threshold": true
+      },
+      "best_rmsd": {
+        "job": "egfr_a",
+        "rank": 1,
+        "vina_score_kcal_mol": -7.342,
+        "experimental_rmsd_angstrom": 1.34140285547991,
+        "within_threshold": true
+      },
+      "poses_within_threshold": 2,
+      "status": "TOP1_RECOVERED"
+    },
+    {
+      "job": "egfr_b",
+      "heavy_atoms": 29,
+      "symmetry_mappings": 1,
+      "pose_count": 20,
+      "top_ranked": {
+        "job": "egfr_b",
+        "rank": 1,
+        "vina_score_kcal_mol": -7.222,
+        "experimental_rmsd_angstrom": 8.42298084061571,
+        "within_threshold": false
+      },
+      "best_rmsd": {
+        "job": "egfr_b",
+        "rank": 5,
+        "vina_score_kcal_mol": -7.014,
+        "experimental_rmsd_angstrom": 1.4144414152736688,
+        "within_threshold": true
+      },
+      "poses_within_threshold": 3,
+      "status": "NATIVE_LIKE_RETURNED_NOT_TOP1"
+    },
+    {
+      "job": "her2",
+      "heavy_atoms": 38,
+      "symmetry_mappings": 12,
+      "pose_count": 20,
+      "top_ranked": {
+        "job": "her2",
+        "rank": 1,
+        "vina_score_kcal_mol": -9.928,
+        "experimental_rmsd_angstrom": 1.9808508073685487,
+        "within_threshold": true
+      },
+      "best_rmsd": {
+        "job": "her2",
+        "rank": 10,
+        "vina_score_kcal_mol": -9.011,
+        "experimental_rmsd_angstrom": 1.275752100156073,
+        "within_threshold": true
+      },
+      "poses_within_threshold": 2,
+      "status": "TOP1_RECOVERED"
+    }
+  ],
+  "artifacts_sha256": {
+    "egfr_a_all_poses.sdf": "4eb0f72e1d600bda4acac5434f8798da7609af00f7a1cbd97fb0ff95d3e89297",
+    "egfr_a_best_rmsd.sdf": "50ddc8304cae0eaa9a204e955eae5606407e7bdfd6905962a69aa6403d030b56",
+    "egfr_a_top1.sdf": "50ddc8304cae0eaa9a204e955eae5606407e7bdfd6905962a69aa6403d030b56",
+    "egfr_b_all_poses.sdf": "4643dc3546557ea0aaa6a80706e98d4f02b1cb65da035677b44d6d541c635e4f",
+    "egfr_b_best_rmsd.sdf": "482070733b687a2302ba28d75ef5384c7c278df35006efaa24f1002c18670fe4",
+    "egfr_b_top1.sdf": "b1afd25131695260fe9f0b70fc60eea32285e402ede5ebeaccad6fb71bf5d96e",
+    "her2_all_poses.sdf": "ece189674c9ad17fe7cef81ec56ab45594047681cfe555601cfbf2dcec011953",
+    "her2_best_rmsd.sdf": "152841abf9132a80999ab0edf75a9f4ad172ff5851e3a00dee98e9004046478e",
+    "her2_top1.sdf": "3d6de95aab4ffc3b0a513e21dc2dae6b0d33abc35b1dbac43625ab0a68631cdb",
+    "pose_metrics.csv": "5c5cbdd7309692561a31c9a8da9bfc9447c4b1f135795ed0bc299aafb1d2dc8d"
+  }
+}
