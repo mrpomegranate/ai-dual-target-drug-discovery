@@ -1,0 +1,82 @@
+{
+  "calibration_performed": false,
+  "fit_label_counts": {
+    "egfr": 4343,
+    "her2": 1524
+  },
+  "fit_molecules": 5210,
+  "gine_config": {
+    "architecture": "gine",
+    "attention_dropout": 0.0,
+    "attention_heads": 4,
+    "batch_size": 64,
+    "dropout": 0.1,
+    "grad_clip_norm": 5.0,
+    "hidden_dim": 128,
+    "huber_delta": 1.0,
+    "inner_stop_fraction": 0.2,
+    "learning_rate": 0.001,
+    "max_epochs": 80,
+    "num_layers": 3,
+    "patience": 12,
+    "seed": 719,
+    "weight_decay": 0.0001
+  },
+  "gine_fold_selected_epochs": [
+    61,
+    34,
+    14,
+    48,
+    53
+  ],
+  "gine_last_batch_average_loss": 0.2572067049218387,
+  "gine_refit_epochs": 48,
+  "limitations": [
+    "Selected 90/10 weight came from fit-only OOF optimization and is not independently validated.",
+    "GINE refit epoch is the median of the five reviewed inner-stop selected epochs.",
+    "The calibration, threshold, validation, and retrospective-test roles are reserved.",
+    "Historical M3 test was consumed; no new independent test was created."
+  ],
+  "model_files": {
+    "gine": {
+      "path": "artifacts\\models\\M4_7_similarity_080_GINE_fit_only.pt",
+      "sha256": "1b080a02ac3f7f8a57a58291ed2b5cdf689397327079307b82a49aa1d5124369"
+    },
+    "rf_egfr": {
+      "path": "artifacts\\models\\M4_7_similarity_080_RF_EGFR.joblib",
+      "sha256": "66b59d1661bf45197461ddd8994b886ef82671a4d5ea91edfb7e626482e49455"
+    },
+    "rf_her2": {
+      "path": "artifacts\\models\\M4_7_similarity_080_RF_HER2.joblib",
+      "sha256": "d36e157cbb2513a6900d99176e44d5ebd6c6a57157dec1ec8406a364679100d6"
+    }
+  },
+  "non_fit_potency_parsed": false,
+  "provenance": {
+    "cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "fit_id_sha256": "d71d64a229d152d5793fdc53a543df959a5a94cd3de0c5f08786e2407a3caf88",
+    "freeze_sha256": "eca659134e34732effa9758e422e73a0a4d9bbba41a39cc85a75c7a80dcc53dd",
+    "gine_reference_sha256": "2ac715db09cee88bf3f9fbf8227735e99bc950c2a8f9bbe0167cd865200c147a",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "rf_reference_sha256": "403263cce7046056fa0f784391e5fa62af7886c90aa0d477302585b8c8a8aa33",
+    "selection_sha256": "622d2628dac49363f97936a2dfcdead8752dfd8ea6af493633f547c0bee0d505"
+  },
+  "rdkit_version": "2026.09.1",
+  "rf_config": {
+    "chirality": true,
+    "fingerprint_bits": 2048,
+    "max_features": "sqrt",
+    "n_estimators": 200,
+    "radius": 2,
+    "seed": 714
+  },
+  "status": "FIT_ONLY_SELECTED_ENSEMBLE_REFIT_COMPLETE_NOT_CALIBRATED",
+  "threshold_selected": false,
+  "torch_version": "2.10.0+cu130",
+  "validation_or_test_scored": false,
+  "weights": {
+    "gine": 0.09999999999999998,
+    "rf": 0.9
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "FIT_ONLY_ENSEMBLE_WEIGHT_SELECTED_FOR_REFIT",
+  "selection_criterion": "minimize_equal_target_pooled_MAE_on_fit_only_OOF",
+  "not_unbiased_selected_model_test": true,
+  "potency_roles_parsed": [
+    "fit"
+  ],
+  "weight_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1.0
+  ],
+  "selected_rf_weight": 0.9,
+  "selected_gine_weight": 0.09999999999999998,
+  "selected_fit_oof_metrics": {
+    "egfr": {
+      "n": 4343,
+      "mae": 0.8073908709783465,
+      "spearman": 0.6936627141723356,
+      "group_macro_mae": 0.8017013069201837
+    },
+    "her2": {
+      "n": 1524,
+      "mae": 0.5974492896191518,
+      "spearman": 0.7152917959925883,
+      "group_macro_mae": 0.65049072375289
+    },
+    "dual": {
+      "paired_n": 657,
+      "positives": 400,
+      "prevalence": 0.60882800608828,
+      "average_precision": 0.8819275232367424
+    },
+    "balanced_mae": 0.7024200802987491
+  },
+  "weight_grid_metrics": [
+    {
+      "rf_weight": 0.0,
+      "gine_weight": 1.0,
+      "balanced_mae": 0.8240188233488916,
+      "egfr_mae": 0.9645965311511986,
+      "her2_mae": 0.6834411155465848,
+      "dual_average_precision": 0.8516042996293869,
+      "egfr_group_macro_mae": 0.9771337139148416,
+      "her2_group_macro_mae": 0.7545798331016453
+    },
+    {
+      "rf_weight": 0.25,
+      "gine_weight": 0.75,
+      "balanced_mae": 0.768222306499017,
+      "egfr_mae": 0.898604528791449,
+      "her2_mae": 0.637840084206585,
+      "dual_average_precision": 0.8693595401578034,
+      "egfr_group_macro_mae": 0.9106286170595288,
+      "her2_group_macro_mae": 0.7074126615640243
+    },
+    {
+      "rf_weight": 0.5,
+      "gine_weight": 0.5,
+      "balanced_mae": 0.7279855881320503,
+      "egfr_mae": 0.8496387279471397,
+      "her2_mae": 0.6063324483169609,
+      "dual_average_precision": 0.8799641257781333,
+      "egfr_group_macro_mae": 0.8560625264739877,
+      "her2_group_macro_mae": 0.6727296072413359
+    },
+    {
+      "rf_weight": 0.75,
+      "gine_weight": 0.25,
+      "balanced_mae": 0.7064266003020457,
+      "egfr_mae": 0.8180032846940164,
+      "her2_mae": 0.5948499159100751,
+      "dual_average_precision": 0.884869815671465,
+      "egfr_group_macro_mae": 0.8172570371806936,
+      "her2_group_macro_mae": 0.6536279527390166
+    },
+    {
+      "rf_weight": 0.9,
+      "gine_weight": 0.09999999999999998,
+      "balanced_mae": 0.7024200802987491,
+      "egfr_mae": 0.8073908709783465,
+      "her2_mae": 0.5974492896191518,
+      "dual_average_precision": 0.8819275232367424,
+      "egfr_group_macro_mae": 0.8017013069201837,
+      "her2_group_macro_mae": 0.65049072375289
+    },
+    {
+      "rf_weight": 1.0,
+      "gine_weight": 0.0,
+      "balanced_mae": 0.7037088271544588,
+      "egfr_mae": 0.803690902417428,
+      "her2_mae": 0.6037267518914896,
+      "dual_average_precision": 0.8799605329531607,
+      "egfr_group_macro_mae": 0.7943904048422843,
+      "her2_group_macro_mae": 0.6522242545563098
+    }
+  ],
+  "provenance": {
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "fit_cv_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "freeze_sha256": "eca659134e34732effa9758e422e73a0a4d9bbba41a39cc85a75c7a80dcc53dd",
+    "rf_oof_sha256": "8956dc065dbcfb589a633603f4a8025aec67edcd1840132edd1c9fcbfdcb7a9a",
+    "gine_oof_sha256": "788c467a69bab8413ff83a91d0dfbd26709f5e3d55f7b724fda424226e7b1416",
+    "rf_json_sha256": "403263cce7046056fa0f784391e5fa62af7886c90aa0d477302585b8c8a8aa33",
+    "gine_json_sha256": "2ac715db09cee88bf3f9fbf8227735e99bc950c2a8f9bbe0167cd865200c147a"
+  },
+  "limitations": [
+    "This stage selects a weight based on FIT OOF; selected OOF metrics are optimistic for the selected model.",
+    "No uncertainty-calibrated PAT lower bound or multiobjective ranking was performed.",
+    "Selection criterion prioritizes equal-target MAE, not dual AP or Precision@K.",
+    "M4 retrospective evaluation is not independent external confirmation."
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "activity_rule": "pIC50 > 6.0 (IC50 < 1000 nM), both targets observed for paired class",
+  "fit_cv_folds": [
+    {
+      "fold": 0,
+      "holdout": {
+        "dual_active": 67,
+        "egfr_active": 767,
+        "egfr_labels": 975,
+        "egfr_nonactive": 208,
+        "egfr_only_active": 21,
+        "her2_active": 123,
+        "her2_labels": 163,
+        "her2_nonactive": 40,
+        "her2_only_active": 2,
+        "molecules": 1042,
+        "neither_active": 6,
+        "not_dual_active": 29,
+        "paired_labels": 96
+      },
+      "holdout_max_group_fraction": 0.697697,
+      "train": {
+        "dual_active": 333,
+        "egfr_active": 2293,
+        "egfr_labels": 3368,
+        "egfr_nonactive": 1075,
+        "egfr_only_active": 60,
+        "her2_active": 1009,
+        "her2_labels": 1361,
+        "her2_nonactive": 352,
+        "her2_only_active": 24,
+        "molecules": 4168,
+        "neither_active": 144,
+        "not_dual_active": 228,
+        "paired_labels": 561
+      }
+    },
+    {
+      "fold": 1,
+      "holdout": {
+        "dual_active": 74,
+        "egfr_active": 568,
+        "egfr_labels": 842,
+        "egfr_nonactive": 274,
+        "egfr_only_active": 26,
+        "her2_active": 237,
+        "her2_labels": 323,
+        "her2_nonactive": 86,
+        "her2_only_active": 7,
+        "molecules": 1042,
+        "neither_active": 16,
+        "not_dual_active": 49,
+        "paired_labels": 123
+      },
+      "holdout_max_group_fraction": 0.137236,
+      "train": {
+        "dual_active": 326,
+        "egfr_active": 2492,
+        "egfr_labels": 3501,
+        "egfr_nonactive": 1009,
+        "egfr_only_active": 55,
+        "her2_active": 895,
+        "her2_labels": 1201,
+        "her2_nonactive": 306,
+        "her2_only_active": 19,
+        "molecules": 4168,
+        "neither_active": 134,
+        "not_dual_active": 208,
+        "paired_labels": 534
+      }
+    },
+    {
+      "fold": 2,
+      "holdout": {
+        "dual_active": 85,
+        "egfr_active": 648,
+        "egfr_labels": 908,
+        "egfr_nonactive": 260,
+        "egfr_only_active": 18,
+        "her2_active": 190,
+        "her2_labels": 272,
+        "her2_nonactive": 82,
+        "her2_only_active": 1,
+        "molecules": 1042,
+        "neither_active": 34,
+        "not_dual_active": 53,
+        "paired_labels": 138
+      },
+      "holdout_max_group_fraction": 0.105566,
+      "train": {
+        "dual_active": 315,
+        "egfr_active": 2412,
+        "egfr_labels": 3435,
+        "egfr_nonactive": 1023,
+        "egfr_only_active": 63,
+        "her2_active": 942,
+        "her2_labels": 1252,
+        "her2_nonactive": 310,
+        "her2_only_active": 25,
+        "molecules": 4168,
+        "neither_active": 116,
+        "not_dual_active": 204,
+        "paired_labels": 519
+      }
+    },
+    {
+      "fold": 3,
+      "holdout": {
+        "dual_active": 57,
+        "egfr_active": 599,
+        "egfr_labels": 829,
+        "egfr_nonactive": 230,
+        "egfr_only_active": 8,
+        "her2_active": 225,
+        "her2_labels": 310,
+        "her2_nonactive": 85,
+        "her2_only_active": 5,
+        "molecules": 1042,
+        "neither_active": 27,
+        "not_dual_active": 40,
+        "paired_labels": 97
+      },
+      "holdout_max_group_fraction": 0.080614,
+      "train": {
+        "dual_active": 343,
+        "egfr_active": 2461,
+        "egfr_labels": 3514,
+        "egfr_nonactive": 1053,
+        "egfr_only_active": 73,
+        "her2_active": 907,
+        "her2_labels": 1214,
+        "her2_nonactive": 307,
+        "her2_only_active": 21,
+        "molecules": 4168,
+        "neither_active": 123,
+        "not_dual_active": 217,
+        "paired_labels": 560
+      }
+    },
+    {
+      "fold": 4,
+      "holdout": {
+        "dual_active": 117,
+        "egfr_active": 478,
+        "egfr_labels": 789,
+        "egfr_nonactive": 311,
+        "egfr_only_active": 8,
+        "her2_active": 357,
+        "her2_labels": 456,
+        "her2_nonactive": 99,
+        "her2_only_active": 11,
+        "molecules": 1042,
+        "neither_active": 67,
+        "not_dual_active": 86,
+        "paired_labels": 203
+      },
+      "holdout_max_group_fraction": 0.078695,
+      "train": {
+        "dual_active": 283,
+        "egfr_active": 2582,
+        "egfr_labels": 3554,
+        "egfr_nonactive": 972,
+        "egfr_only_active": 73,
+        "her2_active": 775,
+        "her2_labels": 1068,
+        "her2_nonactive": 293,
+        "her2_only_active": 15,
+        "molecules": 4168,
+        "neither_active": 83,
+        "not_dual_active": 171,
+        "paired_labels": 454
+      }
+    }
+  ],
+  "fit_totals": {
+    "dual_active": 400,
+    "egfr_active": 3060,
+    "egfr_labels": 4343,
+    "egfr_nonactive": 1283,
+    "egfr_only_active": 81,
+    "her2_active": 1132,
+    "her2_labels": 1524,
+    "her2_nonactive": 392,
+    "her2_only_active": 26,
+    "molecules": 5210,
+    "neither_active": 150,
+    "not_dual_active": 257,
+    "paired_labels": 657
+  },
+  "non_fit_potency_read": false,
+  "notes": [
+    "No model was trained and no threshold was tuned in this step.",
+    "Calibration, threshold, validation and retrospective test potency were not parsed.",
+    "CV fold 0 is chemically concentrated; report molecule-weighted and group-aware metrics.",
+    "Retrospective M4 testing on M2.1 molecules will not be pristine independent confirmation."
+  ],
+  "provenance": {
+    "dataset_sha256": "83a64d02e45ccd9a6310947efcd5cdef9bddc9603edcd55e1d207eb1cafc18b8",
+    "fit_cv_manifest_sha256": "596db97e01eb5a994470919946f614125c7fb62723545e49247aa61a0b18be86",
+    "grouping_policy": "M4.0-morgan2-2048-chiral-scaffold-union-tanimoto-components-v1",
+    "manifest_sha256": "ef46d254295a4289fd28d2d43476ec0799c94292e27e98c3a3d227fa9ea57327",
+    "similarity_cutoff": 0.8
+  },
+  "reads_potency_roles": [
+    "fit"
+  ],
+  "ready_for_rf_gine_cv": true,
+  "status": "fit_only_activity_audit_complete_review_before_freeze",
+  "warnings": [
+    "fold 0: >50% holdout in one similarity component; use group-level diagnostics"
+  ]
+}
